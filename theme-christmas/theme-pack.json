@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "christmas",
+  "name": "Christmas Night",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "Christmas Night theme: a dark workspace with a snowy night scene, a snowman, a lit Christmas tree, gifts, and a red-gold-green palette.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.26",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "christmasSnowman",
+      "skinId": "christmas-snowman",
+      "name": "Christmas Night · Snowman",
+      "appearance": "dark",
+      "portrait": false,
+      "accent": "#e5484d",
+      "frameWidth": 768,
+      "frameHeight": 1024,
+      "portraitAsset": "assets/snowman.png",
+      "startup": false,
+      "cssImages": {
+        "--market-christmas-sky": "assets/christmas-sky.svg",
+        "--market-christmas-aurora": "assets/christmas-aurora.svg",
+        "--market-christmas-sleigh": "assets/christmas-sleigh.svg",
+        "--market-christmas-hills": "assets/christmas-hills.svg",
+        "--market-christmas-hero": "assets/christmas-hero.svg"
+      }
+    }
+  ]
+}

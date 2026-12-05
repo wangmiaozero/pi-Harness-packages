@@ -81,7 +81,7 @@ export async function inspectPack(directory) {
     throw new Error(`${directoryName} parts are invalid`)
   }
   if (new Set(parts).size !== parts.length) throw new Error(`${directoryName} parts are duplicated`)
-  const files = await collectFiles(directory)
+  const files = await collectFiles(directory, kind === 'theme')
   if (partOf) {
     const clipPack = files.find((file) => file.name === 'clip-pack.json')
     if (!clipPack) throw new Error(`${directoryName} is missing clip-pack.json`)
@@ -166,7 +166,7 @@ function assertClipPack(directoryName, pack, files) {
   }
 }
 
-async function collectFiles(directory, prefix = '') {
+async function collectFiles(directory, theme, prefix = '') {
   const found = []
   for (const entry of await readdir(path.join(directory, prefix), { withFileTypes: true })) {
     if (SKIP.has(entry.name.toLowerCase())) continue
@@ -176,13 +176,14 @@ async function collectFiles(directory, prefix = '') {
     const stat = await lstat(full)
     if (stat.isSymbolicLink()) throw new Error(`Symlink is not allowed: ${relative}`)
     if (stat.isDirectory()) {
-      found.push(...(await collectFiles(directory, relative)))
+      found.push(...(await collectFiles(directory, theme, relative)))
       continue
     }
     if (!stat.isFile()) throw new Error(`Special file is not allowed: ${relative}`)
     const base = path.basename(relative).toLowerCase()
     const extension = path.extname(relative).toLowerCase()
-    if (!BARE.has(base) && !EXTENSIONS.has(extension)) throw new Error(`File type is not allowed: ${relative}`)
+    const themeSvg = theme && extension === '.svg' && relative.startsWith('assets/')
+    if (!BARE.has(base) && !EXTENSIONS.has(extension) && !themeSvg) throw new Error(`File type is not allowed: ${relative}`)
     if (stat.size > LIMITS.maxFileBytes) throw new Error(`File exceeds the size limit: ${relative}`)
     found.push({ name: relative, data: await readFile(full) })
     if (found.length > LIMITS.maxEntries) throw new Error('Package has too many files')

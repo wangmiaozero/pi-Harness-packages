@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" class="xmas-sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+  <style><![CDATA[
+.xmas-stars circle {
+  animation: xmas-star-twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes xmas-star-twinkle {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+svg:target * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) { * { animation-play-state: paused !important; } }
+]]></style>
+  <defs>
+    <linearGradient id="xmas-sky-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030817"/>
+      <stop offset="0.45" stop-color="#0a1a3f"/>
+      <stop offset="0.8" stop-color="#173d6b"/>
+      <stop offset="1" stop-color="#2a5684"/>
+    </linearGradient>
+    <radialGradient id="xmas-moon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff4d6" stop-opacity="0.5"/>
+      <stop offset="0.3" stop-color="#ffe7b0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="xmas-moon-face" cx="40%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset="0.7" stop-color="#fbeec8"/>
+      <stop offset="1" stop-color="#e8d29c"/>
+    </radialGradient>
+    <radialGradient id="xmas-haze" cx="30%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#7a5cff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7a5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#xmas-sky-fill)"/>
+  <rect width="1600" height="900" fill="url(#xmas-haze)"/>
+  <g class="xmas-stars" fill="#fff">
+    <!--[-->
+    <circle cx="1255.3" cy="332.3" r="2.1" style="animation-delay:-1s;animation-duration:5.1s;"/>
+    <circle cx="302.6" cy="87.3" r="0.6" style="animation-delay:-0.3s;animation-duration:5.6s;"/>
+    <circle cx="1111.7" cy="287.9" r="0.6" style="animation-delay:-4.6s;animation-duration:5.2s;"/>
+    <circle cx="388.6" cy="172.1" r="2.6" style="animation-delay:-2.6s;animation-duration:5.4s;"/>
+    <circle cx="952.5" cy="114" r="0.6" style="animation-delay:-3.2s;animation-duration:3.1s;"/>
+    <circle cx="1293.8" cy="120" r="1.1" style="animation-delay:-4.1s;animation-duration:3.7s;"/>
+    <circle cx="557.3" cy="334.7" r="0.9" style="animation-delay:-3.3s;animation-duration:4.8s;"/>
+    <circle cx="1415" cy="361.4" r="2.4" style="animation-delay:-2.7s;animation-duration:5.8s;"/>
+    <circle cx="388.7" cy="48.5" r="0.6" style="animation-delay:-3.6s;animation-duration:4.9s;"/>
+    <circle cx="1515" cy="499.9" r="0.6" style="animation-delay:-3.6s;animation-duration:6.3s;"/>
+    <circle cx="323.6" cy="425.6" r="1.8" style="animation-delay:-3.5s;animation-duration:5.1s;"/>
+    <circle cx="409.3" cy="19.9" r="2" style="animation-delay:-4.9s;animation-duration:5.3s;"/>
+    <circle cx="813.2" cy="493.3" r="0.6" style="animation-delay:-5.9s;animation-duration:5.5s;"/>
+    <circle cx="547.1" cy="43.7" r="2" style="animation-delay:-5.3s;animation-duration:5.5s;"/>
+    <circle cx="126.4" cy="263.7" r="0.7" style="animation-delay:-5.8s;animation-duration:4.6s;"/>
+    <circle cx="680.2" cy="493.7" r="2.8" style="animation-delay:-0.3s;animation-duration:5.3s;"/>
+    <circle cx="865.6" cy="493.2" r="1.8" style="animation-delay:-5.8s;animation-duration:3.3s;"/>
+    <circle cx="396.4" cy="22.2" r="0.8" style="animation-delay:-3.4s;animation-duration:4s;"/>
+    <circle cx="699.8" cy="130.3" r="0.6" style="animation-delay:-0.5s;animation-duration:5.1s;"/>
+    <circle cx="1424.3" cy="40.6" r="1.9" style="animation-delay:-2.6s;animation-duration:6s;"/>
+    <circle cx="598" cy="256.7" r="2.5" style="animation-delay:-3.3s;animation-duration:5.3s;"/>
+    <circle cx="411.8" cy="157.5" r="1" style="animation-delay:-3.8s;animation-duration:4.7s;"/>
+    <circle cx="655" cy="311.2" r="1.4" style="animation-delay:-5.2s;animation-duration:4.7s;"/>
+    <circle cx="1036.8" cy="24.2" r="0.8" style="animation-delay:-2.1s;animation-duration:2.7s;"/>
+    <circle cx="708.3" cy="30.4" r="1" style="animation-delay:-0.8s;animation-duration:4.2s;"/>
+    <circle cx="201.8" cy="48.8" r="1.7" style="animation-delay:-0.1s;animation-duration:4.7s;"/>
+    <circle cx="458.1" cy="79.6" r="1.3" style="animation-delay:-3.3s;animation-duration:2.8s;"/>
+    <circle cx="414.8" cy="324.1" r="0.8" style="animation-delay:-3.4s;animation-duration:4.9s;"/>
+    <circle cx="1366.6" cy="145.2" r="1.3" style="animation-delay:-5.6s;animation-duration:6.2s;"/>
+    <circle cx="518.5" cy="437.8" r="0.8" style="animation-delay:-5.2s;animation-duration:4.8s;"/>
+    <circle cx="1479.2" cy="140.2" r="1.5" style="animation-delay:-2.3s;animation-duration:5.6s;"/>
+    <circle cx="1343" cy="344.9" r="0.6" style="animation-delay:-5s;animation-duration:4.5s;"/>
+    <circle cx="1216.2" cy="90.6" r="1.4" style="animation-delay:-2.5s;animation-duration:5.7s;"/>
+    <circle cx="1018.6" cy="501.5" r="0.6" style="animation-delay:-3.2s;animation-duration:3s;"/>
+    <circle cx="1541.6" cy="264.2" r="1.3" style="animation-delay:-5.8s;animation-duration:6.1s;"/>
+    <circle cx="443.3" cy="357.6" r="0.7" style="animation-delay:-4.2s;animation-duration:3s;"/>
+    <circle cx="762.4" cy="23.1" r="0.6" style="animation-delay:-0.2s;animation-duration:3.1s;"/>
+    <circle cx="178" cy="190.3" r="1.6" style="animation-delay:-5.1s;animation-duration:6s;"/>
+    <circle cx="1454.1" cy="357.8" r="0.7" style="animation-delay:-2.9s;animation-duration:5.5s;"/>
+    <circle cx="1568.3" cy="165.9" r="1.3" style="animation-delay:-2.7s;animation-duration:2.9s;"/>
+    <circle cx="339" cy="123.5" r="0.6" style="animation-delay:-5.6s;animation-duration:3.3s;"/>
+    <circle cx="1232.2" cy="188.1" r="1.2" style="animation-delay:-4.8s;animation-duration:4.9s;"/>
+    <circle cx="809.4" cy="155.7" r="0.7" style="animation-delay:-0.8s;animation-duration:4s;"/>
+    <circle cx="998.5" cy="192.8" r="1.8" style="animation-delay:-0.7s;animation-duration:5.5s;"/>
+    <circle cx="498.8" cy="145.5" r="1.3" style="animation-delay:-0.7s;animation-duration:2.8s;"/>
+    <circle cx="653" cy="499.9" r="0.6" style="animation-delay:-2.6s;animation-duration:4.6s;"/>
+    <circle cx="421.1" cy="464.7" r="1.5" style="animation-delay:-5.5s;animation-duration:3s;"/>
+    <circle cx="268.8" cy="474" r="0.7" style="animation-delay:-1.8s;animation-duration:2.9s;"/>
+    <circle cx="1468.2" cy="214.1" r="2.7" style="animation-delay:-0.5s;animation-duration:6.3s;"/>
+    <circle cx="1065.4" cy="183.4" r="0.6" style="animation-delay:-1.7s;animation-duration:3.2s;"/>
+    <circle cx="153.1" cy="144.8" r="0.8" style="animation-delay:-5.6s;animation-duration:5.4s;"/>
+    <circle cx="1370.1" cy="112.8" r="1.9" style="animation-delay:-0.5s;animation-duration:6.3s;"/>
+    <circle cx="775.9" cy="490.7" r="1.1" style="animation-delay:-5.9s;animation-duration:5.1s;"/>
+    <circle cx="1351.6" cy="203.8" r="0.6" style="animation-delay:-3.2s;animation-duration:4.5s;"/>
+    <circle cx="408.6" cy="91.8" r="2.1" style="animation-delay:-1.8s;animation-duration:4.7s;"/>
+    <circle cx="591.6" cy="23.7" r="0.9" style="animation-delay:-2.5s;animation-duration:5.7s;"/>
+    <circle cx="1022.1" cy="173.4" r="2.5" style="animation-delay:-0.8s;animation-duration:2.6s;"/>
+    <circle cx="1358.4" cy="208" r="1.7" style="animation-delay:-1.4s;animation-duration:4.2s;"/>
+    <circle cx="198.5" cy="6.4" r="0.8" style="animation-delay:-0.8s;animation-duration:3.1s;"/>
+    <circle cx="1590.3" cy="56.1" r="0.8" style="animation-delay:-1.4s;animation-duration:3.2s;"/>
+    <circle cx="810.4" cy="332.1" r="0.6" style="animation-delay:-5.1s;animation-duration:3.9s;"/>
+    <circle cx="1339.6" cy="542.3" r="2.2" style="animation-delay:-4.4s;animation-duration:3.9s;"/>
+    <circle cx="985.3" cy="289.9" r="0.8" style="animation-delay:-1.5s;animation-duration:4.9s;"/>
+    <circle cx="261" cy="525.2" r="0.6" style="animation-delay:-5.9s;animation-duration:3.8s;"/>
+    <circle cx="317.9" cy="139.4" r="0.8" style="animation-delay:-0.3s;animation-duration:2.5s;"/>
+    <circle cx="560.7" cy="478.1" r="0.6" style="animation-delay:-4s;animation-duration:6.2s;"/>
+    <circle cx="105" cy="166.1" r="0.8" style="animation-delay:-2.6s;animation-duration:2.7s;"/>
+    <circle cx="1141.6" cy="27.7" r="0.6" style="animation-delay:-5.4s;animation-duration:5.3s;"/>
+    <circle cx="1304.9" cy="222.2" r="0.6" style="animation-delay:-5.7s;animation-duration:6.2s;"/>
+    <circle cx="254.7" cy="444.2" r="0.7" style="animation-delay:-0.6s;animation-duration:6.2s;"/>
+    <circle cx="715" cy="506.1" r="1.9" style="animation-delay:-2.1s;animation-duration:5.7s;"/>
+    <circle cx="1457.8" cy="216" r="0.6" style="animation-delay:-4.7s;animation-duration:5.8s;"/>
+    <circle cx="1517.3" cy="544.9" r="2.2" style="animation-delay:-2.5s;animation-duration:3.5s;"/>
+    <circle cx="580.5" cy="355" r="0.6" style="animation-delay:-1s;animation-duration:6.1s;"/>
+    <circle cx="225.5" cy="0.4" r="0.8" style="animation-delay:-5.1s;animation-duration:2.8s;"/>
+    <circle cx="1020.7" cy="279.7" r="0.6" style="animation-delay:-5.6s;animation-duration:4.8s;"/>
+    <circle cx="1540.3" cy="158.5" r="0.6" style="animation-delay:-5.3s;animation-duration:3.3s;"/>
+    <circle cx="1248.9" cy="177.4" r="1.6" style="animation-delay:-5.9s;animation-duration:3.4s;"/>
+    <circle cx="1495" cy="272.4" r="2.2" style="animation-delay:-5.4s;animation-duration:5.9s;"/>
+    <circle cx="48" cy="541" r="2" style="animation-delay:-2.5s;animation-duration:3.9s;"/>
+    <circle cx="454.7" cy="284" r="0.8" style="animation-delay:-5s;animation-duration:3.4s;"/>
+    <circle cx="1156.8" cy="174.1" r="1.3" style="animation-delay:-3s;animation-duration:6.2s;"/>
+    <circle cx="712" cy="68.5" r="0.6" style="animation-delay:-4.1s;animation-duration:3s;"/>
+    <circle cx="1348.9" cy="392.8" r="0.6" style="animation-delay:-4.6s;animation-duration:6.3s;"/>
+    <circle cx="320.9" cy="319.6" r="0.7" style="animation-delay:-4.1s;animation-duration:3.7s;"/>
+    <circle cx="1434.3" cy="236.2" r="0.6" style="animation-delay:-1.8s;animation-duration:3.4s;"/>
+    <circle cx="335.5" cy="480.6" r="2.2" style="animation-delay:-4.9s;animation-duration:5.3s;"/>
+    <circle cx="1169.6" cy="316.2" r="2.1" style="animation-delay:-5.5s;animation-duration:2.9s;"/>
+    <circle cx="1406.1" cy="383.1" r="2.1" style="animation-delay:-4s;animation-duration:2.5s;"/>
+    <circle cx="462" cy="21.3" r="0.6" style="animation-delay:-0.7s;animation-duration:5.7s;"/>
+    <circle cx="530.8" cy="286.8" r="0.6" style="animation-delay:-5.8s;animation-duration:2.7s;"/>
+    <circle cx="414.2" cy="70.8" r="0.9" style="animation-delay:-4.3s;animation-duration:6.2s;"/>
+    <circle cx="1112.2" cy="97" r="2" style="animation-delay:-4.4s;animation-duration:4.8s;"/>
+    <circle cx="916.3" cy="364.3" r="0.8" style="animation-delay:-2s;animation-duration:6s;"/>
+    <circle cx="1124.7" cy="386.6" r="0.8" style="animation-delay:-5.7s;animation-duration:6.3s;"/>
+    <circle cx="1131.4" cy="10" r="0.7" style="animation-delay:-2.2s;animation-duration:2.6s;"/>
+    <circle cx="860.7" cy="99.2" r="2.7" style="animation-delay:-2.5s;animation-duration:6.1s;"/>
+    <circle cx="1185.2" cy="310.4" r="1" style="animation-delay:-0.2s;animation-duration:5.6s;"/>
+    <circle cx="1555.4" cy="486.6" r="1.2" style="animation-delay:-1.2s;animation-duration:4s;"/>
+    <circle cx="730" cy="229.1" r="1" style="animation-delay:-3.6s;animation-duration:3.3s;"/>
+    <circle cx="1521.8" cy="382.1" r="0.8" style="animation-delay:-3.8s;animation-duration:5.8s;"/>
+    <circle cx="1505.6" cy="141.2" r="1.3" style="animation-delay:-0.1s;animation-duration:5.2s;"/>
+    <circle cx="220.7" cy="309.4" r="2.5" style="animation-delay:-2.5s;animation-duration:6.3s;"/>
+    <circle cx="1481.4" cy="132.9" r="1.1" style="animation-delay:-0.9s;animation-duration:3.9s;"/>
+    <circle cx="273" cy="130.1" r="0.8" style="animation-delay:-5.5s;animation-duration:3s;"/>
+    <circle cx="562.7" cy="6.5" r="0.6" style="animation-delay:-1s;animation-duration:6.1s;"/>
+    <circle cx="1000.8" cy="271.6" r="0.8" style="animation-delay:-1.5s;animation-duration:4.5s;"/>
+    <circle cx="896.9" cy="10.9" r="0.6" style="animation-delay:-3.1s;animation-duration:3.1s;"/>
+    <circle cx="913.5" cy="142.4" r="1" style="animation-delay:-5.4s;animation-duration:2.8s;"/>
+    <circle cx="693.8" cy="89.5" r="0.9" style="animation-delay:-5.3s;animation-duration:3.2s;"/>
+    <!--]-->
+  </g>
+  <circle cx="1270" cy="170" r="230" fill="url(#xmas-moon-glow)"/>
+  <circle cx="1270" cy="170" r="58" fill="url(#xmas-moon-face)"/>
+  <g fill="#e2cc93" opacity="0.5">
+    <circle cx="1252" cy="156" r="10"/>
+    <circle cx="1290" cy="186" r="7"/>
+    <circle cx="1280" cy="146" r="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-christmas",
+  "version": "1.0.0",
+  "private": false,
+  "description": "圣诞夜主题：深色界面，雪夜场景里有雪人、缀满彩灯的圣诞树和礼物，红金绿配色。 / Christmas Night theme: a dark workspace with a snowy night scene, a snowman, a lit Christmas tree, gifts, and a red-gold-green palette.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.26"
+  }
+}

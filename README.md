@@ -32,6 +32,7 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-qwen` | Qwen |
 | `theme-deepseek` | DeepSeek |
 | `theme-zhang-juzheng` | Zhang Juzheng |
+| `theme-christmas` | Christmas Night |
 
 ## 桌宠
 
