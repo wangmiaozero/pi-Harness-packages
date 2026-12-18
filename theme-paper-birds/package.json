@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-paper-birds",
+  "version": "1.0.0",
+  "private": false,
+  "description": "折纸飞鸟 · 温暖的纸张、远山和花枝，搭配十二种可选的折纸鸟。 / Paper Birds · Choose one of twelve origami birds against warm paper, distant mountains and a flowering branch.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.38"
+  }
+}

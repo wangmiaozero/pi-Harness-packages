@@ -1,0 +1,204 @@
+{
+  "formatVersion": 1,
+  "id": "paper-birds",
+  "name": "折纸飞鸟 / Paper Birds",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "折纸飞鸟 · 温暖的纸张、远山和花枝，搭配十二种可选的折纸鸟。 / Paper Birds · Choose one of twelve origami birds against warm paper, distant mountains and a flowering branch.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.38",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "paperBirds",
+      "skinId": "paper-birds",
+      "name": "Paper Birds",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#b24d19",
+      "frameWidth": 832,
+      "frameHeight": 832,
+      "startup": false,
+      "scene": {
+        "label": {
+          "en-US": "Bird",
+          "zh-CN": "鸟类",
+          "zh-TW": "鳥類",
+          "ja-JP": "鳥",
+          "ko-KR": "새",
+          "de-DE": "Vogel",
+          "fr-FR": "Oiseau",
+          "ru-RU": "Птица"
+        },
+        "defaultId": "kingfisher",
+        "layers": {
+          "texture": "assets/textures/paper.webp",
+          "horizon": "assets/scenery/mountains.webp",
+          "topLeft": "assets/scenery/clouds.webp",
+          "topRight": "assets/scenery/branches.webp",
+          "sun": "assets/scenery/sun.webp",
+          "base": "assets/scenery/perch.webp"
+        },
+        "items": [
+          {
+            "id": "sparrow",
+            "name": {
+              "en-US": "Sparrow",
+              "zh-CN": "麻雀",
+              "zh-TW": "麻雀"
+            },
+            "image": "assets/birds/sparrow.webp",
+            "thumbnail": "assets/thumbnails/sparrow.webp",
+            "scale": 0.89,
+            "anchorX": 0.39,
+            "anchorY": 0.827
+          },
+          {
+            "id": "robin",
+            "name": {
+              "en-US": "Robin",
+              "zh-CN": "知更鸟",
+              "zh-TW": "知更鳥"
+            },
+            "image": "assets/birds/robin.webp",
+            "thumbnail": "assets/thumbnails/robin.webp",
+            "scale": 0.91,
+            "anchorX": 0.39,
+            "anchorY": 0.79
+          },
+          {
+            "id": "swallow",
+            "name": {
+              "en-US": "Swallow",
+              "zh-CN": "燕子",
+              "zh-TW": "燕子"
+            },
+            "image": "assets/birds/swallow.webp",
+            "thumbnail": "assets/thumbnails/swallow.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.49,
+            "floating": true
+          },
+          {
+            "id": "parrot",
+            "name": {
+              "en-US": "Parrot",
+              "zh-CN": "鹦鹉",
+              "zh-TW": "鸚鵡"
+            },
+            "image": "assets/birds/parrot.webp",
+            "thumbnail": "assets/thumbnails/parrot.webp",
+            "scale": 0.99,
+            "anchorX": 0.431,
+            "anchorY": 0.561
+          },
+          {
+            "id": "kingfisher",
+            "name": {
+              "en-US": "Kingfisher",
+              "zh-CN": "翠鸟",
+              "zh-TW": "翠鳥"
+            },
+            "image": "assets/birds/kingfisher.webp",
+            "thumbnail": "assets/thumbnails/kingfisher.webp",
+            "scale": 1,
+            "anchorX": 0.505,
+            "anchorY": 0.812
+          },
+          {
+            "id": "owl",
+            "name": {
+              "en-US": "Owl",
+              "zh-CN": "猫头鹰",
+              "zh-TW": "貓頭鷹"
+            },
+            "image": "assets/birds/owl.webp",
+            "thumbnail": "assets/thumbnails/owl.webp",
+            "scale": 0.93,
+            "anchorX": 0.5,
+            "anchorY": 0.9
+          },
+          {
+            "id": "dove",
+            "name": {
+              "en-US": "Dove",
+              "zh-CN": "白鸽",
+              "zh-TW": "白鴿"
+            },
+            "image": "assets/birds/dove.webp",
+            "thumbnail": "assets/thumbnails/dove.webp",
+            "scale": 0.97,
+            "anchorX": 0.394,
+            "anchorY": 0.882
+          },
+          {
+            "id": "magpie",
+            "name": {
+              "en-US": "Magpie",
+              "zh-CN": "喜鹊",
+              "zh-TW": "喜鵲"
+            },
+            "image": "assets/birds/magpie.webp",
+            "thumbnail": "assets/thumbnails/magpie.webp",
+            "scale": 0.99,
+            "anchorX": 0.33,
+            "anchorY": 0.79
+          },
+          {
+            "id": "crane",
+            "name": {
+              "en-US": "Crane",
+              "zh-CN": "丹顶鹤",
+              "zh-TW": "丹頂鶴"
+            },
+            "image": "assets/birds/crane.webp",
+            "thumbnail": "assets/thumbnails/crane.webp",
+            "scale": 1,
+            "anchorX": 0.444,
+            "anchorY": 0.918
+          },
+          {
+            "id": "chick",
+            "name": {
+              "en-US": "Chick",
+              "zh-CN": "小黄鸡",
+              "zh-TW": "小黃雞"
+            },
+            "image": "assets/birds/chick.webp",
+            "thumbnail": "assets/thumbnails/chick.webp",
+            "scale": 0.76,
+            "anchorX": 0.448,
+            "anchorY": 0.866
+          },
+          {
+            "id": "woodpecker",
+            "name": {
+              "en-US": "Woodpecker",
+              "zh-CN": "啄木鸟",
+              "zh-TW": "啄木鳥"
+            },
+            "image": "assets/birds/woodpecker.webp",
+            "thumbnail": "assets/thumbnails/woodpecker.webp",
+            "scale": 0.98,
+            "anchorX": 0.408,
+            "anchorY": 0.902
+          },
+          {
+            "id": "peacock",
+            "name": {
+              "en-US": "Peacock",
+              "zh-CN": "孔雀",
+              "zh-TW": "孔雀"
+            },
+            "image": "assets/birds/peacock.webp",
+            "thumbnail": "assets/thumbnails/peacock.webp",
+            "scale": 1,
+            "anchorX": 0.259,
+            "anchorY": 0.884
+          }
+        ]
+      }
+    }
+  ]
+}

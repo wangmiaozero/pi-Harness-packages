@@ -33,6 +33,7 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-deepseek` | DeepSeek |
 | `theme-zhang-juzheng` | Zhang Juzheng |
 | `theme-christmas` | Christmas Night |
+| `theme-paper-birds` | Paper Birds · 折纸飞鸟 |
 
 ## 桌宠
 
