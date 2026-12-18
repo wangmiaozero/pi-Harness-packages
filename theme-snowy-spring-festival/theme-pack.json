@@ -1,0 +1,181 @@
+{
+  "formatVersion": 1,
+  "id": "snowy-spring-festival",
+  "name": "瑞雪迎春 / Snowy Spring Festival",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "瑞雪迎春 · 雪落宫檐，梅映灯火。换上喜欢的春联，让披着红斗篷的小羊陪你写代码。 / Snowy Spring Festival · Write your own spring couplets under snow-covered eaves, with glowing lanterns and a little lamb in a red cape.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.39",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "snowySpringFestival",
+      "skinId": "snowy-spring-festival",
+      "name": "Snowy Spring Festival",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#c51f26",
+      "frameWidth": 832,
+      "frameHeight": 832,
+      "scene": {
+        "label": {
+          "zh-CN": "生肖羊",
+          "en-US": "Sheep",
+          "zh-TW": "生肖羊",
+          "ja-JP": "ひつじ",
+          "ko-KR": "양",
+          "ru-RU": "Барашек",
+          "fr-FR": "Agneau",
+          "de-DE": "Lamm"
+        },
+        "defaultId": "sheep",
+        "layers": {
+          "texture": "assets/textures/rice-paper.webp",
+          "horizon": "assets/scenery/mountains.webp",
+          "base": "assets/scenery/snow-bank.webp"
+        },
+        "items": [
+          {
+            "id": "sheep",
+            "name": {
+              "zh-CN": "生肖羊",
+              "en-US": "Sheep",
+              "zh-TW": "生肖羊",
+              "ja-JP": "ひつじ",
+              "ko-KR": "양",
+              "ru-RU": "Барашек",
+              "fr-FR": "Agneau",
+              "de-DE": "Lamm"
+            },
+            "image": "assets/decorations/zodiac-sheep.webp",
+            "thumbnail": "assets/decorations/sheep-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          }
+        ],
+        "festival": {
+          "presets": [
+            {
+              "id": "classic",
+              "name": {
+                "zh-CN": "经典新春",
+                "en-US": "Classic",
+                "zh-TW": "經典新春",
+                "ja-JP": "新春の定番",
+                "ko-KR": "새봄의 축복",
+                "ru-RU": "Классика",
+                "fr-FR": "Nouvel An traditionnel",
+                "de-DE": "Neujahrsklassiker"
+              },
+              "upper": "瑞气盈门福运来",
+              "lower": "三阳开泰万事兴",
+              "banner": "万象更新"
+            },
+            {
+              "id": "fortune",
+              "name": {
+                "zh-CN": "吉祥如意",
+                "en-US": "Good fortune",
+                "zh-TW": "吉祥如意",
+                "ja-JP": "吉祥如意",
+                "ko-KR": "행운과 번영",
+                "ru-RU": "Удача",
+                "fr-FR": "Bonne fortune",
+                "de-DE": "Glück"
+              },
+              "upper": "福星高照平安宅",
+              "lower": "喜气常临富贵门",
+              "banner": "吉祥如意"
+            },
+            {
+              "id": "coder",
+              "name": {
+                "zh-CN": "程序员专属",
+                "en-US": "Programmer",
+                "zh-TW": "程式設計師專屬",
+                "ja-JP": "プログラマー",
+                "ko-KR": "프로그래머",
+                "ru-RU": "Программист",
+                "fr-FR": "Programmation",
+                "de-DE": "Programmieren"
+              },
+              "upper": "千行代码皆无错",
+              "lower": "万次构建尽成功",
+              "banner": "永无 Bug"
+            },
+            {
+              "id": "open-source",
+              "name": {
+                "zh-CN": "开源开发者",
+                "en-US": "Open source",
+                "zh-TW": "開源開發者",
+                "ja-JP": "オープンソース",
+                "ko-KR": "오픈 소스",
+                "ru-RU": "Открытый код",
+                "fr-FR": "Logiciel libre",
+                "de-DE": "Open Source"
+              },
+              "upper": "开源汇聚天下智",
+              "lower": "代码连接四海心",
+              "banner": "共创未来"
+            },
+            {
+              "id": "agent",
+              "name": {
+                "zh-CN": "Agent 工作台",
+                "en-US": "Agent workspace",
+                "zh-TW": "Agent 工作台",
+                "ja-JP": "エージェントの作業場",
+                "ko-KR": "에이전트 작업 공간",
+                "ru-RU": "Агент",
+                "fr-FR": "Espace de l’agent",
+                "de-DE": "Agentenbereich"
+              },
+              "upper": "万千任务皆可解",
+              "lower": "百般难题尽能通",
+              "banner": "智启新程"
+            }
+          ],
+          "styles": [
+            "imperial",
+            "paper",
+            "scroll",
+            "snow"
+          ],
+          "defaults": {
+            "mode": "grand",
+            "snow": true,
+            "density": "medium",
+            "speed": 100,
+            "flakeSize": 100,
+            "opacity": 85,
+            "swing": true,
+            "glow": true,
+            "fireworks": true,
+            "petals": true,
+            "breathe": true
+          }
+        }
+      },
+      "startup": false,
+      "cssImages": {
+        "--market-festival-paper": "assets/textures/rice-paper.webp",
+        "--market-festival-plum": "assets/decorations/snowy-plum.webp",
+        "--market-festival-lantern": "assets/decorations/palace-lantern.webp",
+        "--market-festival-roof": "assets/architecture/palace-roof.webp",
+        "--market-festival-town": "assets/architecture/ancient-town.webp",
+        "--market-festival-gifts": "assets/decorations/gifts-ingots.webp",
+        "--market-festival-lamp": "assets/decorations/stone-lantern.webp",
+        "--market-festival-wave": "assets/decorations/bottom-waves.webp",
+        "--market-festival-plaque": "assets/couplets/horizontal-frame.webp",
+        "--market-festival-scroll": "assets/couplets/imperial-frame.webp",
+        "--market-festival-beam": "assets/architecture/beam.svg",
+        "--market-festival-cloud": "assets/decorations/ruyi-cloud.svg",
+        "--market-festival-fret": "assets/architecture/fret.svg",
+        "--market-festival-spark": "assets/decorations/burst.svg"
+      }
+    }
+  ]
+}

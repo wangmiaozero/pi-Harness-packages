@@ -34,6 +34,8 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-zhang-juzheng` | Zhang Juzheng |
 | `theme-christmas` | Christmas Night |
 | `theme-paper-birds` | Paper Birds · 折纸飞鸟 |
+| `theme-spring-of-the-goat` | Spring of the Goat · 羊年新春 |
+| `theme-snowy-spring-festival` | Snowy Spring Festival · 瑞雪迎春 |
 
 ## 桌宠
 

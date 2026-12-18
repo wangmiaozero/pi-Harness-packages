@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "id": "spring-of-the-goat",
+  "name": "羊年新春 / Spring of the Goat",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "羊年新春 · 红梅挑起两盏宫灯，披红围巾的折纸羊立在云山之间。 / Spring of the Goat · A paper goat in a red scarf stands above the clouds, beneath plum blossoms and a pair of lanterns.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.39",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "springOfTheGoat",
+      "skinId": "spring-of-the-goat",
+      "name": "Spring of the Goat",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#c93424",
+      "frameWidth": 896,
+      "frameHeight": 896,
+      "scene": {
+        "label": {
+          "zh-CN": "生肖羊",
+          "zh-TW": "生肖羊",
+          "en-US": "Goat",
+          "ja-JP": "折り紙のヤギ",
+          "ko-KR": "종이 염소",
+          "de-DE": "Papierziege",
+          "fr-FR": "Chèvre",
+          "ru-RU": "Коза"
+        },
+        "defaultId": "goat",
+        "layers": {
+          "texture": "assets/textures/rice-paper.webp",
+          "topLeft": "assets/decorations/palace-eave.webp",
+          "topRight": "assets/decorations/plum-spray.webp",
+          "horizon": "assets/decorations/misty-peaks.webp",
+          "base": "assets/decorations/scholar-rock.webp"
+        },
+        "items": [
+          {
+            "id": "goat",
+            "name": {
+              "zh-CN": "生肖羊",
+              "zh-TW": "生肖羊",
+              "en-US": "Goat",
+              "ja-JP": "折り紙のヤギ",
+              "ko-KR": "종이 염소",
+              "de-DE": "Papierziege",
+              "fr-FR": "Chèvre",
+              "ru-RU": "Коза"
+            },
+            "image": "assets/decorations/zodiac-goat.webp",
+            "thumbnail": "assets/decorations/goat-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.535,
+            "anchorY": 0.94
+          }
+        ]
+      },
+      "startup": false,
+      "cssImages": {
+        "--market-spring-paper": "assets/textures/rice-paper.webp",
+        "--market-spring-cloud": "assets/decorations/ruyi-cloud.webp",
+        "--market-spring-sprig": "assets/decorations/plum-sprig.webp",
+        "--market-spring-waves": "assets/patterns/waves.svg",
+        "--market-spring-lantern": "assets/decorations/lantern.svg",
+        "--market-spring-lantern-small": "assets/decorations/lantern-small.svg"
+      }
+    }
+  ]
+}

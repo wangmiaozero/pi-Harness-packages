@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-spring-of-the-goat",
+  "version": "1.0.0",
+  "private": false,
+  "description": "羊年新春 · 红梅挑起两盏宫灯，披红围巾的折纸羊立在云山之间。 / Spring of the Goat · A paper goat in a red scarf stands above the clouds, beneath plum blossoms and a pair of lanterns.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.39"
+  }
+}

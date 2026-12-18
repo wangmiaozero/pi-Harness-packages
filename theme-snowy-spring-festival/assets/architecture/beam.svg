@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="62" viewBox="0 0 368 62">
+<defs>
+ <linearGradient id="red" x2="0" y2="1">
+  <stop stop-color="#690816"/><stop offset=".21" stop-color="#911419"/><stop offset=".35" stop-color="#d83d21"/><stop offset=".43" stop-color="#a8160f"/><stop offset=".8" stop-color="#bd2e21"/><stop offset=".9" stop-color="#761016"/><stop offset=".96" stop-color="#e55f27"/><stop offset="1" stop-color="#6d1616"/>
+ </linearGradient>
+ <linearGradient id="ice" x2="0" y2="1">
+  <stop stop-color="#fffdf8"/><stop offset=".38" stop-color="#fffafa"/><stop offset=".74" stop-color="#eee2f5"/><stop offset="1" stop-color="#c996ac"/>
+ </linearGradient>
+ <pattern id="meander" width="46" height="22" patternUnits="userSpaceOnUse" y="26">
+  <path d="M0 4h19v14H4V9h10v4H9m14 9V0m23 18H27V4h15v9H32V9h5" stroke="#ffa04b" stroke-width="1.6" fill="none"/>
+ </pattern>
+</defs>
+<path fill="url(#red)" d="M0 12h368v50H0z"/>
+<path fill="url(#meander)" opacity=".25" d="M0 26h368v22H0z"/>
+<path stroke="#ffc069" opacity=".85" d="M0 23h368M0 52h368M0 59h368"/>
+<path fill="url(#ice)" d="M0 7Q14 1 26 7T53 9Q72 11 86 6T122 6Q157 -1 187 8C204 13 222 0 239 6Q253 2 280 7Q290 12 314 6Q329 0 344 7T368 7V17Q356 16 343 19Q326 17 304 19Q282 23 265 17Q249 15 239 19C227 26 214 16 201 18Q192 23 177 19Q156 15 136 17Q126 24 114 18C87 13 78 26 60 19Q39 15 27 18T0 17Z"/>
+</svg>

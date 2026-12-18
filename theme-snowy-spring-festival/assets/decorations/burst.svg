@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+ <radialGradient id="glow"><stop stop-color="#fff4c9"/><stop offset=".25" stop-color="#ff9a35" stop-opacity=".36"/><stop offset="1" stop-color="#ff8842" stop-opacity="0"/></radialGradient>
+ <linearGradient id="trail" x2="0" y2="1"><stop stop-color="#fffbd3"/><stop offset=".27" stop-color="#ffc463"/><stop offset="1" stop-color="#ff9933" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="64" cy="64" r="50" fill="url(#glow)"/>
+<g fill="url(#trail)" stroke-linecap="round">
+<path transform="rotate(0 64 64)" d="M64 6Q67 9 64 60Q61 8 64 6Z M64 1l1 2-1 2-1-2Z"/>
+<path transform="rotate(11.25 64 64)" d="M64 17Q68 20 64 60Q61 19 64 17Z M64 12l1 2-1 2-1-2Z"/>
+<path transform="rotate(22.5 64 64)" d="M64 12Q67 15 64 60Q61 14 64 12Z M64 7l1 2-1 2-1-2Z"/>
+<path transform="rotate(33.75 64 64)" d="M64 7Q68 10 64 60Q61 9 64 7Z M64 2l1 2-1 2-1-2Z"/>
+<path transform="rotate(45 64 64)" d="M64 18Q67 21 64 60Q61 20 64 18Z M64 13l1 2-1 2-1-2Z"/>
+<path transform="rotate(56.25 64 64)" d="M64 13Q68 16 64 60Q61 15 64 13Z M64 8l1 2-1 2-1-2Z"/>
+<path transform="rotate(67.5 64 64)" d="M64 8Q67 11 64 60Q61 10 64 8Z M64 3l1 2-1 2-1-2Z"/>
+<path transform="rotate(78.75 64 64)" d="M64 19Q68 22 64 60Q61 21 64 19Z M64 14l1 2-1 2-1-2Z"/>
+<path transform="rotate(90 64 64)" d="M64 14Q67 17 64 60Q61 16 64 14Z M64 9l1 2-1 2-1-2Z"/>
+<path transform="rotate(101.25 64 64)" d="M64 9Q68 12 64 60Q61 11 64 9Z M64 4l1 2-1 2-1-2Z"/>
+<path transform="rotate(112.5 64 64)" d="M64 20Q67 23 64 60Q61 22 64 20Z M64 15l1 2-1 2-1-2Z"/>
+<path transform="rotate(123.75 64 64)" d="M64 15Q68 18 64 60Q61 17 64 15Z M64 10l1 2-1 2-1-2Z"/>
+<path transform="rotate(135 64 64)" d="M64 10Q67 13 64 60Q61 12 64 10Z M64 5l1 2-1 2-1-2Z"/>
+<path transform="rotate(146.25 64 64)" d="M64 21Q68 24 64 60Q61 23 64 21Z M64 16l1 2-1 2-1-2Z"/>
+<path transform="rotate(157.5 64 64)" d="M64 16Q67 19 64 60Q61 18 64 16Z M64 11l1 2-1 2-1-2Z"/>
+<path transform="rotate(168.75 64 64)" d="M64 11Q68 14 64 60Q61 13 64 11Z M64 6l1 2-1 2-1-2Z"/>
+<path transform="rotate(180 64 64)" d="M64 6Q67 9 64 60Q61 8 64 6Z M64 1l1 2-1 2-1-2Z"/>
+<path transform="rotate(191.25 64 64)" d="M64 17Q68 20 64 60Q61 19 64 17Z M64 12l1 2-1 2-1-2Z"/>
+<path transform="rotate(202.5 64 64)" d="M64 12Q67 15 64 60Q61 14 64 12Z M64 7l1 2-1 2-1-2Z"/>
+<path transform="rotate(213.75 64 64)" d="M64 7Q68 10 64 60Q61 9 64 7Z M64 2l1 2-1 2-1-2Z"/>
+<path transform="rotate(225 64 64)" d="M64 18Q67 21 64 60Q61 20 64 18Z M64 13l1 2-1 2-1-2Z"/>
+<path transform="rotate(236.25 64 64)" d="M64 13Q68 16 64 60Q61 15 64 13Z M64 8l1 2-1 2-1-2Z"/>
+<path transform="rotate(247.5 64 64)" d="M64 8Q67 11 64 60Q61 10 64 8Z M64 3l1 2-1 2-1-2Z"/>
+<path transform="rotate(258.75 64 64)" d="M64 19Q68 22 64 60Q61 21 64 19Z M64 14l1 2-1 2-1-2Z"/>
+<path transform="rotate(270 64 64)" d="M64 14Q67 17 64 60Q61 16 64 14Z M64 9l1 2-1 2-1-2Z"/>
+<path transform="rotate(281.25 64 64)" d="M64 9Q68 12 64 60Q61 11 64 9Z M64 4l1 2-1 2-1-2Z"/>
+<path transform="rotate(292.5 64 64)" d="M64 20Q67 23 64 60Q61 22 64 20Z M64 15l1 2-1 2-1-2Z"/>
+<path transform="rotate(303.75 64 64)" d="M64 15Q68 18 64 60Q61 17 64 15Z M64 10l1 2-1 2-1-2Z"/>
+<path transform="rotate(315 64 64)" d="M64 10Q67 13 64 60Q61 12 64 10Z M64 5l1 2-1 2-1-2Z"/>
+<path transform="rotate(326.25 64 64)" d="M64 21Q68 24 64 60Q61 23 64 21Z M64 16l1 2-1 2-1-2Z"/>
+<path transform="rotate(337.5 64 64)" d="M64 16Q67 19 64 60Q61 18 64 16Z M64 11l1 2-1 2-1-2Z"/>
+<path transform="rotate(348.75 64 64)" d="M64 11Q68 14 64 60Q61 13 64 11Z M64 6l1 2-1 2-1-2Z"/>
+</g>
+</svg>

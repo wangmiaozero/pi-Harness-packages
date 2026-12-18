@@ -19,6 +19,6 @@
   ],
   "piHarness": {
     "kind": "theme",
-    "compatible": ">=2.4.38"
+    "compatible": ">=2.4.39"
   }
 }
