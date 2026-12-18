@@ -642,6 +642,22 @@
       "previewUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-office-v1.0.2/theme-office-v1.0.2-preview.webp"
     },
     {
+      "name": "@piharness/theme-paper-birds",
+      "kind": "theme",
+      "version": "1.0.0",
+      "description": "折纸飞鸟 · 温暖的纸张、远山和花枝，搭配十二种可选的折纸鸟。 / Paper Birds · Choose one of twelve origami birds against warm paper, distant mountains and a flowering branch.",
+      "author": "wangmiao",
+      "license": "MIT",
+      "compatible": ">=2.4.39",
+      "partOf": null,
+      "parts": [],
+      "downloadUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-paper-birds-v1.0.0/theme-paper-birds-v1.0.0.zip",
+      "sha256": "ad62a29aaee17400d54204b46c7b5583d902e62efb10b01e27c23562500c1042",
+      "compressedSize": 1542805,
+      "unpackedSize": 1550879,
+      "previewUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-paper-birds-v1.0.0/theme-paper-birds-v1.0.0-preview.webp"
+    },
+    {
       "name": "@piharness/theme-phoebe",
       "kind": "theme",
       "version": "1.0.2",
@@ -672,6 +688,38 @@
       "compressedSize": 18195929,
       "unpackedSize": 18381453,
       "previewUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-qwen-v1.0.2/theme-qwen-v1.0.2-preview.webp"
+    },
+    {
+      "name": "@piharness/theme-snowy-spring-festival",
+      "kind": "theme",
+      "version": "1.0.0",
+      "description": "瑞雪迎春 · 雪落宫檐，梅映灯火。换上喜欢的春联，让披着红斗篷的小羊陪你写代码。 / Snowy Spring Festival · Write your own spring couplets under snow-covered eaves, with glowing lanterns and a little lamb in a red cape.",
+      "author": "wangmiao",
+      "license": "MIT",
+      "compatible": ">=2.4.39",
+      "partOf": null,
+      "parts": [],
+      "downloadUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-snowy-spring-festival-v1.0.0/theme-snowy-spring-festival-v1.0.0.zip",
+      "sha256": "fd610084feb9919acc7ee86a760284882ffea502c381f08aa2e6e34c980b4e04",
+      "compressedSize": 1451687,
+      "unpackedSize": 1461958,
+      "previewUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-snowy-spring-festival-v1.0.0/theme-snowy-spring-festival-v1.0.0-preview.webp"
+    },
+    {
+      "name": "@piharness/theme-spring-of-the-goat",
+      "kind": "theme",
+      "version": "1.0.0",
+      "description": "羊年新春 · 红梅挑起两盏宫灯，披红围巾的折纸羊立在云山之间。 / Spring of the Goat · A paper goat in a red scarf stands above the clouds, beneath plum blossoms and a pair of lanterns.",
+      "author": "wangmiao",
+      "license": "MIT",
+      "compatible": ">=2.4.39",
+      "partOf": null,
+      "parts": [],
+      "downloadUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-spring-of-the-goat-v1.0.0/theme-spring-of-the-goat-v1.0.0.zip",
+      "sha256": "4a879869393da50f97d1b2e598b0e0558b746d5576037dfa3d7002fc893b2f37",
+      "compressedSize": 633235,
+      "unpackedSize": 640429,
+      "previewUrl": "https://github.com/wangmiaozero/pi-Harness-packages/releases/download/theme-spring-of-the-goat-v1.0.0/theme-spring-of-the-goat-v1.0.0-preview.webp"
     },
     {
       "name": "@piharness/theme-starship",
