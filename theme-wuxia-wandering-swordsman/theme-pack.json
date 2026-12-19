@@ -1,0 +1,265 @@
+{
+  "formatVersion": 1,
+  "id": "wuxia-wandering-swordsman",
+  "name": "江湖行·仗剑天涯 / Wuxia · Wandering Swordsman",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "江湖行·仗剑天涯 / Wuxia · Wandering Swordsman — 中国武侠系列。白衣剑客踏遍六境，月照枫林，风送诗行。 Six ink landscapes with falling leaves, poetry and a wandering swordsman.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "wuxiaWanderingSwordsman",
+      "skinId": "wuxia-wandering-swordsman",
+      "name": "Wuxia · Wandering Swordsman",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#a51f24",
+      "frameWidth": 1536,
+      "frameHeight": 1024,
+      "startup": false,
+      "scene": {
+        "label": {
+          "zh-CN": "剑客",
+          "en-US": "Swordsman"
+        },
+        "defaultId": "moon",
+        "journal": {
+          "layout": "scroll",
+          "title": "江湖行",
+          "seal": "武侠",
+          "motto": "人生不止一种标准答案",
+          "lantern": "侠",
+          "stamp": "江湖",
+          "verses": [
+            {
+              "text": "仗剑行天下，\n快意恩仇梦，\n江湖一身轻。",
+              "author": "",
+              "work": "原创题诗"
+            },
+            {
+              "author": "李白",
+              "work": "侠客行",
+              "text": "赵客缦胡缨，\n吴钩霜雪明。\n银鞍照白马，\n飒沓如流星。"
+            },
+            {
+              "author": "李白",
+              "work": "侠客行",
+              "text": "十步杀一人，\n千里不留行。\n事了拂衣去，\n深藏身与名。"
+            },
+            {
+              "author": "贾岛",
+              "work": "剑客",
+              "text": "十年磨一剑，\n霜刃未曾试。\n今日把示君，\n谁有不平事。"
+            },
+            {
+              "author": "李白",
+              "work": "行路难·其一",
+              "text": "长风破浪会有时，\n直挂云帆济沧海。"
+            },
+            {
+              "author": "李白",
+              "work": "将进酒",
+              "text": "人生得意须尽欢，\n莫使金樽空对月。"
+            },
+            {
+              "author": "苏轼",
+              "work": "定风波",
+              "text": "竹杖芒鞋轻胜马，\n谁怕？\n一蓑烟雨任平生。"
+            },
+            {
+              "author": "王维",
+              "work": "终南别业",
+              "text": "行到水穷处，\n坐看云起时。"
+            },
+            {
+              "author": "李白",
+              "work": "月下独酌四首·其一",
+              "text": "举杯邀明月，\n对影成三人。"
+            },
+            {
+              "author": "王昌龄",
+              "work": "从军行七首·其四",
+              "text": "黄沙百战穿金甲，\n不破楼兰终不还。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "人生不止一种标准答案。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "一剑一酒，\n且行天涯。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "山高路远，\n江湖再见。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "此身如风，\n不问归途。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "心有江湖，\n何处不是天涯。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "世间万般路，\n自有我归途。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "一壶浊酒，\n半卷江湖。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "提剑赴山海，\n乘风入江湖。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "明月照归人，\n长剑伴远行。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "不问前路几多远，\n只求此心仍少年。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "江湖路远，\n且饮此杯。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "此去山河万里，\n归来仍是少年。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "风雪一程，\n江湖一梦。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "一剑入江湖，\n山海任我行。"
+            },
+            {
+              "author": "",
+              "work": "现代题字",
+              "text": "剑在手，\n路在心。"
+            }
+          ]
+        },
+        "layers": {
+          "sun": "assets/moon.webp",
+          "topLeft": "assets/maple.webp",
+          "topRight": "assets/bamboo.webp",
+          "base": "assets/cliff.webp",
+          "horizon": "assets/mountains.webp"
+        },
+        "items": [
+          {
+            "id": "moon",
+            "name": {
+              "zh-CN": "月下江湖",
+              "en-US": "Moonlit peaks"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-moon.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "rain",
+            "name": {
+              "zh-CN": "烟雨江湖",
+              "en-US": "Misty rain"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-rain.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "desert",
+            "name": {
+              "zh-CN": "大漠孤剑",
+              "en-US": "Desert pass"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-desert.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "snow",
+            "name": {
+              "zh-CN": "风雪夜归人",
+              "en-US": "Home through snow"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-snow.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "bamboo",
+            "name": {
+              "zh-CN": "竹海听风",
+              "en-US": "Bamboo breeze"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-bamboo.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "quiet",
+            "name": {
+              "zh-CN": "静观江湖",
+              "en-US": "Still waters"
+            },
+            "image": "assets/hero.webp",
+            "thumbnail": "assets/preview-quiet.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ]
+      },
+      "cssImages": {
+        "--market-skin-scroll-rain": "assets/rain.webp",
+        "--market-skin-scroll-desert": "assets/desert.webp",
+        "--market-skin-scroll-snow": "assets/snow.webp",
+        "--market-skin-scroll-grove": "assets/grove.webp",
+        "--market-skin-scroll-inn": "assets/inn.webp",
+        "--market-skin-scroll-lantern": "assets/lantern.webp",
+        "--market-skin-scroll-falls": "assets/falls.webp",
+        "--market-skin-scroll-temple": "assets/temple.webp",
+        "--market-skin-scroll-boat": "assets/boat.webp",
+        "--market-skin-scroll-wine": "assets/wine.webp",
+        "--market-skin-scroll-mist": "assets/mist.webp",
+        "--market-skin-scroll-frame": "assets/frame.webp",
+        "--market-skin-scroll-paper": "assets/paper.webp",
+        "--market-skin-scroll-maple": "assets/maple.webp",
+        "--market-skin-scroll-bamboo": "assets/bamboo.webp",
+        "--market-skin-scroll-mountains": "assets/mountains.webp"
+      }
+    }
+  ]
+}

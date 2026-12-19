@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "id": "ming-yongle-sunset",
+  "name": "大明·永乐 — 山河落日 / Great Ming · Yongle Sunset",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "大明系列 · 朱棣披甲骑白马，远望落日城阙与海上帆影。配艺术舆图、双龙、红梅和自定题字。 / Armored Zhu Di on a white horse overlooks palace roofs and a fleet at sunset, framed by gilded dragons, an artistic map and custom inscriptions.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "mingYongleSunset",
+      "skinId": "ming-yongle-sunset",
+      "name": "Great Ming · Yongle Sunset",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#8f2119",
+      "frameWidth": 1254,
+      "frameHeight": 1254,
+      "startup": false,
+      "scene": {
+        "label": {
+          "zh-CN": "朱棣与白马",
+          "en-US": "Zhu Di and horse"
+        },
+        "defaultId": "sunset",
+        "layers": {
+          "texture": "assets/rice-paper.webp",
+          "topLeft": "assets/plum-branch.webp",
+          "topRight": "assets/map.webp",
+          "horizon": "assets/sky.webp"
+        },
+        "items": [
+          {
+            "id": "sunset",
+            "name": {
+              "zh-CN": "山河落日",
+              "en-US": "Sunset"
+            },
+            "image": "assets/horse.webp",
+            "thumbnail": "assets/sunset.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "storm",
+            "name": {
+              "zh-CN": "永乐风云",
+              "en-US": "Storm"
+            },
+            "image": "assets/horse.webp",
+            "thumbnail": "assets/storm.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "quiet",
+            "name": {
+              "zh-CN": "静观山河",
+              "en-US": "Quiet"
+            },
+            "image": "assets/horse.webp",
+            "thumbnail": "assets/quiet.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ]
+      },
+      "cssImages": {
+        "--market-skin-dragon": "assets/dragon.webp",
+        "--market-skin-waves": "assets/waves.webp",
+        "--market-skin-flag": "assets/flag.webp",
+        "--market-skin-sky": "assets/sky.webp",
+        "--market-skin-paper": "assets/rice-paper.webp",
+        "--market-skin-silk": "assets/button-cinnabar-v2.webp",
+        "--market-skin-cloud": "assets/ruyi-cloud.webp",
+        "--market-skin-corner": "assets/frame-corner-v2.webp"
+      }
+    }
+  ]
+}

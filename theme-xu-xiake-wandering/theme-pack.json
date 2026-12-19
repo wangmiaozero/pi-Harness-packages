@@ -1,0 +1,221 @@
+{
+  "formatVersion": 1,
+  "id": "xu-xiake-wandering",
+  "name": "徐霞客·山河行记 / Wandering Mountains and Rivers",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "大明系列 · 执杖看云起，四季山河间品诗读游记。 Explore four painted seasons with Xu Xiake, classical poetry and travel notes.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "xuXiakeWandering",
+      "skinId": "xu-xiake-wandering",
+      "name": "Wandering Mountains and Rivers",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#805031",
+      "frameWidth": 1536,
+      "frameHeight": 1024,
+      "startup": false,
+      "scene": {
+        "label": {
+          "en-US": "Traveler",
+          "zh-CN": "徐霞客"
+        },
+        "defaultId": "summer",
+        "journal": {
+          "title": "徐霞客",
+          "seal": "游记",
+          "motto": "人生不止一种标准答案",
+          "verses": [
+            {
+              "author": "原创",
+              "work": "山河行记",
+              "text": "万里山河，\n皆在脚下；\n行万里路，\n读万卷景。"
+            },
+            {
+              "author": "王维",
+              "work": "终南别业",
+              "text": "行到水穷处，\n坐看云起时。"
+            },
+            {
+              "author": "李白",
+              "work": "山中问答",
+              "text": "桃花流水窅然去，\n别有天地非人间。"
+            },
+            {
+              "author": "李白",
+              "work": "行路难·其一",
+              "text": "长风破浪会有时，\n直挂云帆济沧海。"
+            },
+            {
+              "author": "陆游",
+              "work": "游山西村",
+              "text": "山重水复疑无路，\n柳暗花明又一村。"
+            },
+            {
+              "author": "杜甫",
+              "work": "望岳",
+              "text": "会当凌绝顶，\n一览众山小。"
+            },
+            {
+              "author": "王维",
+              "work": "鹿柴",
+              "text": "空山不见人，\n但闻人语响。"
+            },
+            {
+              "author": "王安石",
+              "work": "登飞来峰",
+              "text": "不畏浮云遮望眼，\n自缘身在最高层。"
+            },
+            {
+              "author": "陶渊明",
+              "work": "饮酒·其五",
+              "text": "采菊东篱下，\n悠然见南山。"
+            },
+            {
+              "author": "苏轼",
+              "work": "定风波",
+              "text": "竹杖芒鞋轻胜马，\n谁怕？\n一蓑烟雨任平生。"
+            },
+            {
+              "author": "徐霞客",
+              "work": "游天台山日记",
+              "text": "云散日朗，人意山光，俱有喜态。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "人生不止一种标准答案。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "山河辽阔，自有归途。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "世界很大，不必只有一种活法。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "不必循着别人的地图寻找自己。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "前路未必平坦，却自有风景。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "山河无尽，探索不止。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "每一步远行，都是新的答案。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "此去山高水长。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "心有山海，脚下有路。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "不问归期，只问山河。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "人生不是一条既定的路线。"
+            },
+            {
+              "author": "原创",
+              "work": "现代主题文案",
+              "text": "走自己的路，看自己的山河。"
+            }
+          ]
+        },
+        "layers": {
+          "texture": "assets/paper.webp",
+          "topLeft": "assets/plum.webp",
+          "topRight": "assets/pine.webp",
+          "base": "assets/traveler.webp",
+          "sun": "assets/boat.webp",
+          "horizon": "assets/village.webp"
+        },
+        "items": [
+          {
+            "id": "spring",
+            "name": {
+              "en-US": "Spring",
+              "zh-CN": "春·烟雨江南"
+            },
+            "image": "assets/spring.webp",
+            "thumbnail": "assets/preview-spring.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "summer",
+            "name": {
+              "en-US": "Summer",
+              "zh-CN": "夏·云海奇峰"
+            },
+            "image": "assets/summer.webp",
+            "thumbnail": "assets/preview-summer.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "autumn",
+            "name": {
+              "en-US": "Autumn",
+              "zh-CN": "秋·万山红遍"
+            },
+            "image": "assets/autumn.webp",
+            "thumbnail": "assets/preview-autumn.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "winter",
+            "name": {
+              "en-US": "Winter",
+              "zh-CN": "冬·寒江独行"
+            },
+            "image": "assets/winter.webp",
+            "thumbnail": "assets/preview-winter.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ]
+      },
+      "cssImages": {
+        "--market-skin-paper": "assets/paper.webp",
+        "--market-skin-pine": "assets/pine.webp",
+        "--market-skin-village": "assets/village.webp",
+        "--market-skin-map": "assets/map.svg",
+        "--market-skin-mist": "assets/mist.svg",
+        "--market-skin-falls": "assets/falls.svg",
+        "--market-skin-summer": "assets/summer.webp",
+        "--market-skin-ridge": "assets/ridge.svg"
+      }
+    }
+  ]
+}

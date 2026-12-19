@@ -1,0 +1,22 @@
+{
+  "name": "@piharness/theme-rainy-retreat",
+  "version": "1.0.0",
+  "private": false,
+  "description": "森林午后与雨夜书房，搭配离线雨声、猫咪呼噜与定时混音。 A forest study with drifting rain, offline field recordings and a sleep timer.",
+  "license": "MIT AND CC0-1.0 AND CC-BY-4.0",
+  "author": {
+    "name": "wangmiao"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

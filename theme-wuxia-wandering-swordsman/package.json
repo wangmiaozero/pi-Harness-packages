@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-wuxia-wandering-swordsman",
+  "version": "1.0.0",
+  "private": false,
+  "description": "江湖行·仗剑天涯 / Wuxia · Wandering Swordsman — 中国武侠系列。白衣剑客踏遍六境，月照枫林，风送诗行。 Six ink landscapes with falling leaves, poetry and a wandering swordsman.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

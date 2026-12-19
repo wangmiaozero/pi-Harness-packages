@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "id": "xp-classic",
+  "name": "Windows XP · 经典回忆 / XP Classic",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "Windows XP · 经典回忆 / XP Classic — 非官方复古桌面，六种外观与经典开始菜单。 Unofficial desktop tribute with six styles and a Start menu.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "xpClassic",
+      "skinId": "xp-classic",
+      "name": "XP Classic",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#0054e3",
+      "frameWidth": 1536,
+      "frameHeight": 1024,
+      "startup": false,
+      "scene": {
+        "label": {
+          "en-US": "Desktop",
+          "zh-CN": "桌面"
+        },
+        "defaultId": "blue",
+        "layers": {},
+        "items": [
+          {
+            "id": "blue",
+            "name": {
+              "en-US": "Luna Blue",
+              "zh-CN": "Luna 蓝"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/blue.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "silver",
+            "name": {
+              "en-US": "Luna Silver",
+              "zh-CN": "Luna 银"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/silver.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "olive",
+            "name": {
+              "en-US": "Luna Olive Green",
+              "zh-CN": "Luna 橄榄绿"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/olive.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "royale",
+            "name": {
+              "en-US": "Royale Blue",
+              "zh-CN": "皇家蓝"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/royale.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "classic",
+            "name": {
+              "en-US": "Windows Classic",
+              "zh-CN": "Windows 经典"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/classic.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "focus",
+            "name": {
+              "en-US": "XP Focus",
+              "zh-CN": "XP 专注"
+            },
+            "image": "assets/hills.webp",
+            "thumbnail": "assets/focus.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ]
+      },
+      "cssImages": {
+        "--market-skin-xp-app": "assets/app.svg",
+        "--market-skin-xp-folder": "assets/folder.svg",
+        "--market-skin-xp-git": "assets/git.svg",
+        "--market-skin-xp-history": "assets/history.svg",
+        "--market-skin-xp-images": "assets/images.svg",
+        "--market-skin-xp-models": "assets/models.svg",
+        "--market-skin-xp-open": "assets/open.svg",
+        "--market-skin-xp-panel": "assets/panel.svg",
+        "--market-skin-xp-pc": "assets/pc.svg",
+        "--market-skin-xp-search": "assets/search.svg",
+        "--market-skin-xp-terminal": "assets/terminal.svg",
+        "--market-skin-xp-tools": "assets/tools.svg"
+      }
+    }
+  ]
+}

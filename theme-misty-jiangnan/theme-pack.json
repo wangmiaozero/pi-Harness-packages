@@ -1,0 +1,888 @@
+{
+  "formatVersion": 1,
+  "id": "misty-jiangnan",
+  "name": "烟雨江南 · 小楼听雨 / Misty Jiangnan",
+  "author": "wangmiao",
+  "version": "1.0.0",
+  "description": "小楼听雨，昼夜水乡、舟影与十三轨离线环境音。 A canal town by day and night with ripples, lanterns and thirteen offline sound layers.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "mistyJiangnan",
+      "skinId": "misty-jiangnan",
+      "name": "Misty Jiangnan",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#355e46",
+      "frameWidth": 1586,
+      "frameHeight": 992,
+      "startup": false,
+      "scene": {
+        "defaultId": "day",
+        "label": {
+          "zh-CN": "水乡",
+          "en-US": "Canal"
+        },
+        "layers": {},
+        "items": [
+          {
+            "id": "day",
+            "name": {
+              "zh-CN": "烟雨古镇",
+              "en-US": "Misty Water Town"
+            },
+            "image": "assets/day.webp",
+            "thumbnail": "assets/day.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "night",
+            "name": {
+              "zh-CN": "江南雨夜",
+              "en-US": "Rainy Night"
+            },
+            "image": "assets/night.webp",
+            "thumbnail": "assets/night.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "spring",
+            "name": {
+              "zh-CN": "杏花春雨",
+              "en-US": "Apricot Rain"
+            },
+            "image": "assets/spring.webp",
+            "thumbnail": "assets/spring.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "canal",
+            "name": {
+              "zh-CN": "乌篷听雨",
+              "en-US": "Rain on a Covered Boat"
+            },
+            "image": "assets/canal.webp",
+            "thumbnail": "assets/canal.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "temple",
+            "name": {
+              "zh-CN": "寒山钟声",
+              "en-US": "Distant Temple Bells"
+            },
+            "image": "assets/temple.webp",
+            "thumbnail": "assets/temple.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "lake",
+            "name": {
+              "zh-CN": "西湖烟雨",
+              "en-US": "Misty West Lake"
+            },
+            "image": "assets/lake.webp",
+            "thumbnail": "assets/lake.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "ink",
+            "name": {
+              "zh-CN": "水墨清欢",
+              "en-US": "Ink Focus"
+            },
+            "image": "assets/ink.webp",
+            "thumbnail": "assets/ink.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ],
+        "audio": {
+          "label": {
+            "zh-CN": "江南听雨",
+            "en-US": "Canal Rain"
+          },
+          "tracks": [
+            {
+              "id": "drizzle",
+              "name": {
+                "zh-CN": "江南细雨",
+                "en-US": "Drizzle"
+              },
+              "file": "assets/audio/drizzle.mp3",
+              "license": "MIT",
+              "gain": 60,
+              "weather": "medium"
+            },
+            {
+              "id": "drops",
+              "name": {
+                "zh-CN": "屋檐滴雨",
+                "en-US": "Eaves"
+              },
+              "file": "assets/audio/drops.mp3",
+              "license": "MIT",
+              "gain": 40
+            },
+            {
+              "id": "river",
+              "name": {
+                "zh-CN": "流水潺潺",
+                "en-US": "Stream"
+              },
+              "file": "assets/audio/river.mp3",
+              "license": "MIT",
+              "gain": 20
+            },
+            {
+              "id": "bell",
+              "name": {
+                "zh-CN": "远寺钟声",
+                "en-US": "Bell"
+              },
+              "file": "assets/audio/bell.mp3",
+              "license": "MIT",
+              "gain": 0,
+              "interval": 71
+            },
+            {
+              "id": "spring",
+              "name": {
+                "zh-CN": "连续春雨",
+                "en-US": "Spring"
+              },
+              "file": "assets/audio/spring.mp3",
+              "license": "MIT",
+              "gain": 0,
+              "weather": "light"
+            },
+            {
+              "id": "tiles",
+              "name": {
+                "zh-CN": "雨打青瓦",
+                "en-US": "Tiles"
+              },
+              "file": "assets/audio/tiles.mp3",
+              "license": "MIT",
+              "gain": 0,
+              "weather": "heavy"
+            },
+            {
+              "id": "stone",
+              "name": {
+                "zh-CN": "雨打石板",
+                "en-US": "Stone"
+              },
+              "file": "assets/audio/stone.mp3",
+              "license": "MIT",
+              "gain": 0
+            },
+            {
+              "id": "canal",
+              "name": {
+                "zh-CN": "雨落河面",
+                "en-US": "Canal"
+              },
+              "file": "assets/audio/canal.mp3",
+              "license": "MIT",
+              "gain": 0,
+              "weather": "storm"
+            },
+            {
+              "id": "willow",
+              "name": {
+                "zh-CN": "柳叶风声",
+                "en-US": "Willow"
+              },
+              "file": "assets/audio/willow.mp3",
+              "license": "MIT",
+              "gain": 8
+            },
+            {
+              "id": "boat",
+              "name": {
+                "zh-CN": "船边水声",
+                "en-US": "Boat"
+              },
+              "file": "assets/audio/boat.mp3",
+              "license": "MIT",
+              "gain": 0
+            },
+            {
+              "id": "insects",
+              "name": {
+                "zh-CN": "夏夜虫鸣",
+                "en-US": "Crickets"
+              },
+              "file": "assets/audio/insects.mp3",
+              "license": "MIT",
+              "gain": 0
+            },
+            {
+              "id": "birds",
+              "name": {
+                "zh-CN": "清晨鸟鸣",
+                "en-US": "Birds"
+              },
+              "file": "assets/audio/birds.mp3",
+              "license": "MIT",
+              "gain": 0
+            },
+            {
+              "id": "thunder",
+              "name": {
+                "zh-CN": "远处雷雨",
+                "en-US": "Thunder"
+              },
+              "file": "assets/audio/thunder.mp3",
+              "license": "MIT",
+              "gain": 0
+            }
+          ],
+          "mixes": [
+            {
+              "name": {
+                "zh-CN": "烟雨古镇",
+                "en-US": "Misty Water Town"
+              },
+              "levels": {
+                "drizzle": 60,
+                "drops": 40,
+                "river": 20,
+                "willow": 8
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "江南雨夜",
+                "en-US": "Rainy Night"
+              },
+              "levels": {
+                "spring": 48,
+                "drops": 40,
+                "river": 20
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "杏花春雨",
+                "en-US": "Apricot Rain"
+              },
+              "levels": {
+                "spring": 45,
+                "river": 20,
+                "birds": 12
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "乌篷听雨",
+                "en-US": "Rain on a Covered Boat"
+              },
+              "levels": {
+                "tiles": 42,
+                "river": 20,
+                "boat": 30
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "寒山钟声",
+                "en-US": "Distant Temple Bells"
+              },
+              "levels": {
+                "drizzle": 46,
+                "river": 22
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "西湖烟雨",
+                "en-US": "Misty West Lake"
+              },
+              "levels": {
+                "drizzle": 42,
+                "canal": 22,
+                "willow": 17
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "水墨清欢",
+                "en-US": "Ink Focus"
+              },
+              "levels": {
+                "drizzle": 38
+              }
+            }
+          ]
+        },
+        "weather": {
+          "river": {
+            "labels": {
+              "boat": {
+                "zh-CN": "乌篷船",
+                "en-US": "Boat"
+              },
+              "reflection": {
+                "zh-CN": "船影",
+                "en-US": "Reflection"
+              },
+              "lamp": {
+                "zh-CN": "船灯",
+                "en-US": "Cabin light"
+              },
+              "lantern": {
+                "zh-CN": "红灯笼",
+                "en-US": "Lantern"
+              },
+              "paper": {
+                "zh-CN": "杏花纸灯",
+                "en-US": "Blossoms"
+              },
+              "sway": {
+                "zh-CN": "摇曳",
+                "en-US": "Sway"
+              },
+              "willow": {
+                "zh-CN": "垂柳",
+                "en-US": "Willow"
+              },
+              "petals": {
+                "zh-CN": "落花",
+                "en-US": "Petals"
+              },
+              "rings": {
+                "zh-CN": "涟漪",
+                "en-US": "Ripples"
+              },
+              "flow": {
+                "zh-CN": "流水",
+                "en-US": "Current"
+              },
+              "drips": {
+                "zh-CN": "屋檐滴水",
+                "en-US": "Eaves"
+              },
+              "float": {
+                "zh-CN": "漂浮",
+                "en-US": "Bobbing"
+              },
+              "travel": {
+                "zh-CN": "沿河移动",
+                "en-US": "Drift"
+              },
+              "x": {
+                "zh-CN": "船位",
+                "en-US": "Position"
+              },
+              "y": {
+                "zh-CN": "远近",
+                "en-US": "Depth"
+              },
+              "opacity": {
+                "zh-CN": "播放器透明度",
+                "en-US": "Player opacity"
+              },
+              "poem": {
+                "zh-CN": "诗词",
+                "en-US": "Verse"
+              },
+              "daily": {
+                "zh-CN": "每日诗词",
+                "en-US": "Daily"
+              },
+              "vertical": {
+                "zh-CN": "竖排",
+                "en-US": "Vertical"
+              },
+              "seal": {
+                "zh-CN": "印章",
+                "en-US": "Seal"
+              },
+              "author": {
+                "zh-CN": "作者",
+                "en-US": "Author"
+              },
+              "work": {
+                "zh-CN": "作品",
+                "en-US": "Title"
+              },
+              "size": {
+                "zh-CN": "字号",
+                "en-US": "Font size"
+              },
+              "ink": {
+                "zh-CN": "墨色",
+                "en-US": "Ink"
+              },
+              "spacing": {
+                "zh-CN": "字距",
+                "en-US": "Spacing"
+              },
+              "line": {
+                "zh-CN": "行距",
+                "en-US": "Leading"
+              },
+              "shift": {
+                "zh-CN": "题字位置",
+                "en-US": "Offset"
+              },
+              "custom": {
+                "zh-CN": "自定义",
+                "en-US": "Custom"
+              },
+              "modern": {
+                "zh-CN": "短句",
+                "en-US": "Phrases"
+              },
+              "font": {
+                "zh-CN": "字体",
+                "en-US": "Font"
+              },
+              "alpha": {
+                "zh-CN": "文字透明度",
+                "en-US": "Opacity"
+              },
+              "density": {
+                "zh-CN": "涟漪密度",
+                "en-US": "Ripple density"
+              },
+              "fog": {
+                "zh-CN": "雾浓度",
+                "en-US": "Fog"
+              },
+              "low": {
+                "zh-CN": "低动态",
+                "en-US": "Reduced motion"
+              },
+              "clock": {
+                "zh-CN": "随时间切换",
+                "en-US": "Local time"
+              },
+              "lattice": {
+                "zh-CN": "木格窗",
+                "en-US": "Lattice"
+              },
+              "speed": {
+                "zh-CN": "航速",
+                "en-US": "Boat speed"
+              },
+              "rain": {
+                "zh-CN": "雨幕透明度",
+                "en-US": "Rain opacity"
+              },
+              "veil": {
+                "zh-CN": "阅读遮罩",
+                "en-US": "Veil"
+              },
+              "bamboo": {
+                "zh-CN": "竹叶",
+                "en-US": "Bamboo"
+              },
+              "interval": {
+                "zh-CN": "钟声间隔（秒）",
+                "en-US": "Bell interval(s)"
+              },
+              "magnolia": {
+                "zh-CN": "玉兰",
+                "en-US": "Magnolia"
+              },
+              "hills": {
+                "zh-CN": "山水角饰",
+                "en-US": "Ink hills"
+              },
+              "cloud": {
+                "zh-CN": "如意云纹",
+                "en-US": "Cloud"
+              },
+              "signature": {
+                "zh-CN": "署名",
+                "en-US": "Attribution"
+              },
+              "wake": {
+                "zh-CN": "船边水波",
+                "en-US": "Wake"
+              },
+              "papergrain": {
+                "zh-CN": "纸纹",
+                "en-US": "Paper grain"
+              },
+              "light": {
+                "zh-CN": "江南微雨",
+                "en-US": "Drizzle"
+              },
+              "drift": {
+                "zh-CN": "花瓣密度",
+                "en-US": "Petal density"
+              },
+              "preset": {
+                "zh-CN": "随场景",
+                "en-US": "By scene"
+              },
+              "show": {
+                "zh-CN": "显示诗词",
+                "en-US": "Show verse"
+              },
+              "quiet": {
+                "zh-CN": "纯白噪音",
+                "en-US": "Audio only"
+              },
+              "background": {
+                "zh-CN": "背景透明度",
+                "en-US": "Scene opacity"
+              },
+              "flash": {
+                "zh-CN": "雷雨",
+                "en-US": "Thunderstorm"
+              },
+              "spring": {
+                "zh-CN": "江南春雨",
+                "en-US": "Spring rain"
+              },
+              "medium": {
+                "zh-CN": "烟雨连绵",
+                "en-US": "Steady rain"
+              },
+              "heavy": {
+                "zh-CN": "夏日骤雨",
+                "en-US": "Summer downpour"
+              },
+              "storm": {
+                "zh-CN": "江南雷雨",
+                "en-US": "Thunderstorm"
+              },
+              "lampstrength": {
+                "zh-CN": "船灯亮度",
+                "en-US": "Boat lamp"
+              },
+              "decor": {
+                "zh-CN": "画面与装饰",
+                "en-US": "Scene and decorations"
+              }
+            },
+            "verses": [
+              {
+                "text": "小楼一夜听春雨，\n深巷明朝卖杏花。",
+                "author": "陆游",
+                "work": "临安春雨初霁"
+              },
+              {
+                "text": "世味年来薄似纱，谁令骑马客京华。\n小楼一夜听春雨，深巷明朝卖杏花。\n矮纸斜行闲作草，晴窗细乳戏分茶。\n素衣莫起风尘叹，犹及清明可到家。",
+                "author": "陆游",
+                "work": "临安春雨初霁"
+              },
+              {
+                "text": "江南好，风景旧曾谙。\n日出江花红胜火，春来江水绿如蓝。\n能不忆江南？",
+                "author": "白居易",
+                "work": "忆江南"
+              },
+              {
+                "text": "千里莺啼绿映红，水村山郭酒旗风。\n南朝四百八十寺，多少楼台烟雨中。",
+                "author": "杜牧",
+                "work": "江南春"
+              },
+              {
+                "text": "黄梅时节家家雨，青草池塘处处蛙。\n有约不来过夜半，闲敲棋子落灯花。",
+                "author": "赵师秀",
+                "work": "约客"
+              },
+              {
+                "text": "古木阴中系短篷，杖藜扶我过桥东。\n沾衣欲湿杏花雨，吹面不寒杨柳风。",
+                "author": "志南",
+                "work": "绝句"
+              },
+              {
+                "text": "西塞山前白鹭飞，桃花流水鳜鱼肥。\n青箬笠，绿蓑衣，斜风细雨不须归。",
+                "author": "张志和",
+                "work": "渔歌子"
+              },
+              {
+                "text": "水光潋滟晴方好，山色空蒙雨亦奇。\n欲把西湖比西子，淡妆浓抹总相宜。",
+                "author": "苏轼",
+                "work": "饮湖上初晴后雨·其二"
+              },
+              {
+                "text": "好雨知时节，当春乃发生。\n随风潜入夜，润物细无声。\n野径云俱黑，江船火独明。\n晓看红湿处，花重锦官城。",
+                "author": "杜甫",
+                "work": "春夜喜雨"
+              },
+              {
+                "text": "一蓑烟雨任平生。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "且听风吟，且看雨落。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "半窗烟雨，一盏清茶。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "人间烟火，山水清欢。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "一城烟雨，一卷诗书。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "烟雨入江南，山水如墨染。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "人生不止一种标准答案。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "不必匆忙，且听雨落。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "慢煮时光，静待花开。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "窗外是江南，笔下是世界。",
+                "author": "",
+                "work": ""
+              },
+              {
+                "text": "沾衣欲湿杏花雨，\n吹面不寒杨柳风。",
+                "author": "志南",
+                "work": "绝句"
+              },
+              {
+                "text": "斜风细雨不须归。",
+                "author": "张志和",
+                "work": "渔歌子"
+              },
+              {
+                "text": "姑苏城外寒山寺，\n夜半钟声到客船。",
+                "author": "张继",
+                "work": "枫桥夜泊"
+              },
+              {
+                "text": "水光潋滟晴方好，\n山色空蒙雨亦奇。",
+                "author": "苏轼",
+                "work": "饮湖上初晴后雨·其二"
+              }
+            ],
+            "seal": "江南",
+            "eaves": [
+              [
+                [
+                  84.4,
+                  33
+                ],
+                [
+                  84.4,
+                  61
+                ]
+              ],
+              [
+                [
+                  85,
+                  32.7
+                ],
+                [
+                  85,
+                  62
+                ]
+              ],
+              [
+                [
+                  88,
+                  30
+                ],
+                [
+                  88,
+                  65
+                ]
+              ],
+              [
+                [
+                  90.6,
+                  27.6
+                ],
+                [
+                  90.6,
+                  66
+                ]
+              ],
+              [
+                [
+                  94,
+                  24
+                ],
+                [
+                  94,
+                  68
+                ]
+              ],
+              [
+                [
+                  96,
+                  22
+                ],
+                [
+                  96,
+                  70
+                ]
+              ],
+              [
+                [
+                  98,
+                  19
+                ],
+                [
+                  98,
+                  71
+                ]
+              ]
+            ],
+            "presets": {
+              "day": {
+                "layout": "town",
+                "verse": 0,
+                "mix": 0
+              },
+              "night": {
+                "layout": "town",
+                "verse": 0,
+                "mix": 1
+              },
+              "spring": {
+                "layout": "town",
+                "verse": 19,
+                "mix": 2
+              },
+              "canal": {
+                "layout": "close",
+                "verse": 20,
+                "mix": 3
+              },
+              "temple": {
+                "layout": "open",
+                "verse": 21,
+                "mix": 4
+              },
+              "lake": {
+                "layout": "open",
+                "verse": 22,
+                "mix": 5
+              },
+              "ink": {
+                "layout": "still",
+                "verse": 0,
+                "mix": 6
+              }
+            }
+          },
+          "panes": [
+            [
+              [
+                0,
+                64
+              ],
+              [
+                78,
+                64
+              ],
+              [
+                83,
+                66
+              ],
+              [
+                83,
+                74
+              ],
+              [
+                91,
+                85
+              ],
+              [
+                100,
+                87
+              ],
+              [
+                100,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ]
+          ],
+          "lights": [
+            [
+              94,
+              43
+            ],
+            [
+              98,
+              40
+            ]
+          ],
+          "foliage": [
+            [
+              22,
+              0
+            ],
+            [
+              94,
+              0
+            ]
+          ],
+          "title": {
+            "zh-CN": "烟雨江南",
+            "en-US": "Misty Jiangnan"
+          },
+          "subtitle": {
+            "zh-CN": "小楼听雨",
+            "en-US": "Listening to rain"
+          }
+        }
+      },
+      "cssImages": {
+        "--market-skin-boat": "assets/boat.webp",
+        "--market-skin-willow": "assets/willow.webp",
+        "--market-skin-apricot": "assets/apricot.webp",
+        "--market-skin-red": "assets/red.webp",
+        "--market-skin-day": "assets/day.webp",
+        "--market-skin-night": "assets/night.webp",
+        "--market-skin-title": "assets/title.webp",
+        "--market-skin-bamboo": "assets/bamboo.webp",
+        "--market-skin-magnolia": "assets/magnolia.webp",
+        "--market-skin-hills": "assets/hills.webp",
+        "--market-skin-cloud": "assets/cloud.webp"
+      }
+    }
+  ]
+}

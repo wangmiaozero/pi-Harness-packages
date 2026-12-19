@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-misty-jiangnan",
+  "version": "1.0.0",
+  "private": false,
+  "description": "小楼听雨，昼夜水乡、舟影与十三轨离线环境音。 A canal town by day and night with ripples, lanterns and thirteen offline sound layers.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

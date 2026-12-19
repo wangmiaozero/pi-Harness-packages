@@ -1,0 +1,147 @@
+{
+  "formatVersion": 1,
+  "id": "summer-konbini",
+  "name": "盛夏·便利店 / 夏のコンビニ / Summer Konbini",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "盛夏·便利店 / 夏のコンビニ / Summer Konbini — 海边电车、玻璃风铃与七种夏日光景。 Seven seaside scenes from dawn to starlight.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "summerKonbini",
+      "skinId": "summer-konbini",
+      "name": "Summer Konbini",
+      "appearance": "light",
+      "portrait": false,
+      "accent": "#0879e8",
+      "frameWidth": 1536,
+      "frameHeight": 1024,
+      "startup": false,
+      "scene": {
+        "panorama": {
+          "title": "夏のコンビニ",
+          "subtitle": "あの夏、またここで。"
+        },
+        "label": {
+          "zh-CN": "便利店",
+          "en-US": "Shop",
+          "ja-JP": "コンビニ"
+        },
+        "defaultId": "day",
+        "layers": {
+          "horizon": "assets/bay.webp",
+          "topLeft": "assets/branch.webp",
+          "topRight": "assets/bell.webp",
+          "sun": "assets/cloud.webp",
+          "base": "assets/train.webp"
+        },
+        "items": [
+          {
+            "id": "day",
+            "name": {
+              "zh-CN": "盛夏便利店",
+              "en-US": "Summer afternoon",
+              "ja-JP": "夏のコンビニ"
+            },
+            "image": "assets/shop.webp",
+            "thumbnail": "assets/preview-day.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "rain",
+            "name": {
+              "zh-CN": "海边阵雨",
+              "en-US": "Seaside shower",
+              "ja-JP": "海辺の雨"
+            },
+            "image": "assets/lights.webp",
+            "thumbnail": "assets/preview-rain.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "dusk",
+            "name": {
+              "zh-CN": "黄昏归途",
+              "en-US": "Home at dusk",
+              "ja-JP": "夕暮れの帰り道"
+            },
+            "image": "assets/lights.webp",
+            "thumbnail": "assets/preview-dusk.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "night",
+            "name": {
+              "zh-CN": "夏夜未眠",
+              "en-US": "Summer night",
+              "ja-JP": "夏の夜"
+            },
+            "image": "assets/lights.webp",
+            "thumbnail": "assets/preview-night.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "quiet",
+            "name": {
+              "zh-CN": "静谧夏日",
+              "en-US": "Quiet summer",
+              "ja-JP": "静かな夏"
+            },
+            "image": "assets/shop.webp",
+            "thumbnail": "assets/preview-quiet.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "dawn",
+            "name": {
+              "zh-CN": "清晨",
+              "en-US": "Morning",
+              "ja-JP": "朝"
+            },
+            "image": "assets/shop.webp",
+            "thumbnail": "assets/preview-dawn.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          },
+          {
+            "id": "clear",
+            "name": {
+              "zh-CN": "雨后初晴",
+              "en-US": "After rain",
+              "ja-JP": "雨上がり"
+            },
+            "image": "assets/shop.webp",
+            "thumbnail": "assets/preview-clear.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 1
+          }
+        ]
+      },
+      "cssImages": {
+        "--market-skin-rain": "assets/rain.webp",
+        "--market-skin-dawn": "assets/dawn.webp",
+        "--market-skin-dusk": "assets/dusk.webp",
+        "--market-skin-night": "assets/night.webp",
+        "--market-skin-flowers": "assets/flowers.webp",
+        "--market-skin-bike": "assets/bike.webp",
+        "--market-skin-vendor": "assets/vendor.webp",
+        "--market-skin-bay": "assets/bay.webp",
+        "--market-skin-branch": "assets/branch.webp"
+      }
+    }
+  ]
+}

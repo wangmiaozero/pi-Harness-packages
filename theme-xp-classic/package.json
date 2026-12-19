@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-xp-classic",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Windows XP · 经典回忆 / XP Classic — 非官方复古桌面，六种外观与经典开始菜单。 Unofficial desktop tribute with six styles and a Start menu.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

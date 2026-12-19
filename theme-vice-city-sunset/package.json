@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-vice-city-sunset",
+  "version": "1.0.0",
+  "private": false,
+  "description": "非官方热带都市游戏视觉致敬主题。双主角、复古跑车与六种海滨光景。 Unofficial tropical city game tribute with two leads, a vintage coupe and six coastal scenes.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

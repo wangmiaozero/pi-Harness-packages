@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-summer-konbini",
+  "version": "1.0.0",
+  "private": false,
+  "description": "盛夏·便利店 / 夏のコンビニ / Summer Konbini — 海边电车、玻璃风铃与七种夏日光景。 Seven seaside scenes from dawn to starlight.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

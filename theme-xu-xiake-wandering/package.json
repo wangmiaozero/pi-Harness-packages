@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-xu-xiake-wandering",
+  "version": "1.0.0",
+  "private": false,
+  "description": "大明系列 · 执杖看云起，四季山河间品诗读游记。 Explore four painted seasons with Xu Xiake, classical poetry and travel notes.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

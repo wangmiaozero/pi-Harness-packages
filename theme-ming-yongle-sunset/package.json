@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-ming-yongle-sunset",
+  "version": "1.0.0",
+  "private": false,
+  "description": "大明系列 · 朱棣披甲骑白马，远望落日城阙与海上帆影。配艺术舆图、双龙、红梅和自定题字。 / Armored Zhu Di on a white horse overlooks palace roofs and a fleet at sunset, framed by gilded dragons, an artistic map and custom inscriptions.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

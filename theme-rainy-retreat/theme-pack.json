@@ -1,0 +1,578 @@
+{
+  "formatVersion": 1,
+  "id": "rainy-retreat",
+  "name": "雨屋书房 · 听雨 / Rainy Retreat",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "森林午后与雨夜书房，搭配离线雨声、猫咪呼噜与定时混音。 A forest study with drifting rain, offline field recordings and a sleep timer.",
+  "license": "MIT AND CC0-1.0 AND CC-BY-4.0",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "rainyRetreat",
+      "skinId": "rainy-retreat",
+      "name": "Rainy Retreat",
+      "appearance": "dark",
+      "portrait": false,
+      "accent": "#ffc477",
+      "frameWidth": 1586,
+      "frameHeight": 992,
+      "startup": false,
+      "scene": {
+        "defaultId": "night",
+        "label": {
+          "zh-CN": "窗景",
+          "en-US": "Window"
+        },
+        "layers": {},
+        "items": [
+          {
+            "id": "night",
+            "name": {
+              "zh-CN": "雨夜书房",
+              "en-US": "Rainy study"
+            },
+            "image": "assets/night.webp",
+            "thumbnail": "assets/night.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "clear": "assets/night-clear.webp"
+          },
+          {
+            "id": "day",
+            "name": {
+              "zh-CN": "森林午后",
+              "en-US": "Forest afternoon"
+            },
+            "image": "assets/day.webp",
+            "thumbnail": "assets/day.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "clear": "assets/day-clear.webp"
+          }
+        ],
+        "audio": {
+          "label": {
+            "zh-CN": "雨声白噪音",
+            "en-US": "Rain sounds"
+          },
+          "tracks": [
+            {
+              "id": "window",
+              "name": {
+                "zh-CN": "窗外中雨",
+                "en-US": "Window rain"
+              },
+              "file": "assets/audio/window.mp3",
+              "license": "CC0 + CC BY 4.0",
+              "gain": 60,
+              "weather": "medium"
+            },
+            {
+              "id": "light",
+              "name": {
+                "zh-CN": "窗外小雨",
+                "en-US": "Light rain"
+              },
+              "file": "assets/audio/light.mp3",
+              "license": "CC0",
+              "gain": 0,
+              "weather": "light"
+            },
+            {
+              "id": "forest",
+              "name": {
+                "zh-CN": "森林细雨",
+                "en-US": "Forest drizzle"
+              },
+              "file": "assets/audio/forest.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "steady",
+              "name": {
+                "zh-CN": "连续中雨",
+                "en-US": "Steady rain"
+              },
+              "file": "assets/audio/steady.mp3",
+              "license": "CC BY 4.0",
+              "gain": 0
+            },
+            {
+              "id": "heavy",
+              "name": {
+                "zh-CN": "夏日大雨",
+                "en-US": "Summer downpour"
+              },
+              "file": "assets/audio/heavy.mp3",
+              "license": "CC0",
+              "gain": 0,
+              "weather": "heavy"
+            },
+            {
+              "id": "glass",
+              "name": {
+                "zh-CN": "雨滴敲窗",
+                "en-US": "On glass"
+              },
+              "file": "assets/audio/glass.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "roof",
+              "name": {
+                "zh-CN": "屋檐雨滴",
+                "en-US": "Tin roof"
+              },
+              "file": "assets/audio/roof.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "leaves",
+              "name": {
+                "zh-CN": "雨打树叶",
+                "en-US": "On leaves"
+              },
+              "file": "assets/audio/leaves.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "storm",
+              "name": {
+                "zh-CN": "远处雷雨",
+                "en-US": "Distant storm"
+              },
+              "file": "assets/audio/storm.mp3",
+              "license": "CC BY 4.0",
+              "gain": 0,
+              "weather": "storm"
+            },
+            {
+              "id": "cabin",
+              "name": {
+                "zh-CN": "木屋雨声",
+                "en-US": "Cabin rain"
+              },
+              "file": "assets/audio/cabin.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "night",
+              "name": {
+                "zh-CN": "夜间微雨",
+                "en-US": "Night drizzle"
+              },
+              "file": "assets/audio/night.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "wind",
+              "name": {
+                "zh-CN": "森林风声",
+                "en-US": "Wind"
+              },
+              "file": "assets/audio/wind.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "fire",
+              "name": {
+                "zh-CN": "壁炉",
+                "en-US": "Fireplace"
+              },
+              "file": "assets/audio/fire.mp3",
+              "license": "Public Domain",
+              "gain": 0
+            },
+            {
+              "id": "birds",
+              "name": {
+                "zh-CN": "清晨鸟鸣",
+                "en-US": "Birds"
+              },
+              "file": "assets/audio/birds.mp3",
+              "license": "CC0",
+              "gain": 0
+            },
+            {
+              "id": "insects",
+              "name": {
+                "zh-CN": "夜间虫鸣",
+                "en-US": "Crickets"
+              },
+              "file": "assets/audio/insects.mp3",
+              "license": "Public Domain",
+              "gain": 0
+            },
+            {
+              "id": "cat",
+              "name": {
+                "zh-CN": "猫咪呼噜",
+                "en-US": "Purring"
+              },
+              "file": "assets/audio/cat.mp3",
+              "license": "CC0",
+              "gain": 0
+            }
+          ],
+          "mixes": [
+            {
+              "name": {
+                "zh-CN": "森林雨天",
+                "en-US": "Forest shower"
+              },
+              "levels": {
+                "window": 55,
+                "glass": 25,
+                "leaves": 15,
+                "wind": 10
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "深夜木屋",
+                "en-US": "Late cabin"
+              },
+              "levels": {
+                "cabin": 40,
+                "roof": 20,
+                "fire": 15,
+                "cat": 8
+              }
+            },
+            {
+              "name": {
+                "zh-CN": "雨后清晨",
+                "en-US": "Morning"
+              },
+              "levels": {
+                "light": 35,
+                "birds": 10,
+                "wind": 8
+              }
+            }
+          ]
+        },
+        "weather": {
+          "title": {
+            "zh-CN": "雨屋书房",
+            "en-US": "Rainy Retreat"
+          },
+          "subtitle": {
+            "zh-CN": "听雨 · 写码 · 思考 · 创造",
+            "en-US": "Listen · Code · Think · Create"
+          },
+          "panes": [
+            [
+              [
+                34.6,
+                17
+              ],
+              [
+                39,
+                11
+              ],
+              [
+                44,
+                7.6
+              ],
+              [
+                50.8,
+                5.5
+              ],
+              [
+                50.8,
+                54
+              ],
+              [
+                46,
+                54
+              ],
+              [
+                46,
+                61
+              ],
+              [
+                43,
+                60
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                30.5,
+                52
+              ],
+              [
+                29.5,
+                44
+              ],
+              [
+                32,
+                33
+              ]
+            ],
+            [
+              [
+                52.5,
+                5
+              ],
+              [
+                68,
+                3.3
+              ],
+              [
+                77.8,
+                3.1
+              ],
+              [
+                77.8,
+                65.3
+              ],
+              [
+                52.5,
+                65.3
+              ]
+            ],
+            [
+              [
+                79.6,
+                3.6
+              ],
+              [
+                85,
+                5.5
+              ],
+              [
+                90.9,
+                11.5
+              ],
+              [
+                93,
+                29
+              ],
+              [
+                97.1,
+                44
+              ],
+              [
+                95.5,
+                59
+              ],
+              [
+                93,
+                57
+              ],
+              [
+                89,
+                65.5
+              ],
+              [
+                79.6,
+                65.5
+              ]
+            ]
+          ],
+          "steam": [
+            37.7,
+            72.1
+          ],
+          "lights": [
+            [
+              26.6,
+              59
+            ],
+            [
+              48.8,
+              61
+            ],
+            [
+              88.1,
+              49.6
+            ]
+          ],
+          "foliage": [
+            [
+              41,
+              38
+            ],
+            [
+              70,
+              18
+            ],
+            [
+              88,
+              17
+            ]
+          ],
+          "regions": [
+            {
+              "id": "coffee",
+              "name": {
+                "zh-CN": "热咖啡",
+                "en-US": "Coffee"
+              },
+              "center": [
+                38,
+                72
+              ],
+              "radius": [
+                5.4,
+                11
+              ],
+              "steam": true
+            },
+            {
+              "id": "lantern",
+              "name": {
+                "zh-CN": "煤油灯",
+                "en-US": "Lantern"
+              },
+              "center": [
+                48.7,
+                60.5
+              ],
+              "radius": [
+                3.9,
+                9
+              ],
+              "light": 1
+            },
+            {
+              "id": "cabin",
+              "name": {
+                "zh-CN": "远处木屋",
+                "en-US": "Distant cottage"
+              },
+              "center": [
+                88.5,
+                47
+              ],
+              "radius": [
+                7,
+                8.5
+              ],
+              "light": 2
+            },
+            {
+              "id": "cat",
+              "name": {
+                "zh-CN": "熟睡的猫",
+                "en-US": "Sleeping cat"
+              },
+              "center": [
+                89,
+                74
+              ],
+              "radius": [
+                13,
+                8
+              ],
+              "outline": [
+                [
+                  80.77,
+                  72.88
+                ],
+                [
+                  82.53,
+                  73.08
+                ],
+                [
+                  83.61,
+                  71.27
+                ],
+                [
+                  84.49,
+                  70.97
+                ],
+                [
+                  84.99,
+                  69.66
+                ],
+                [
+                  85.69,
+                  70.46
+                ],
+                [
+                  87.26,
+                  69.05
+                ],
+                [
+                  89.41,
+                  68.45
+                ],
+                [
+                  91.49,
+                  68.75
+                ],
+                [
+                  93.32,
+                  69.76
+                ],
+                [
+                  94.96,
+                  71.17
+                ],
+                [
+                  96.15,
+                  73.08
+                ],
+                [
+                  96.97,
+                  76.41
+                ],
+                [
+                  96.72,
+                  78.43
+                ],
+                [
+                  95.84,
+                  79.03
+                ],
+                [
+                  91.42,
+                  79.74
+                ],
+                [
+                  88.34,
+                  79.74
+                ],
+                [
+                  86.07,
+                  80.04
+                ],
+                [
+                  84.74,
+                  79.33
+                ],
+                [
+                  82.6,
+                  78.73
+                ],
+                [
+                  81.46,
+                  77.32
+                ],
+                [
+                  81.34,
+                  75.0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

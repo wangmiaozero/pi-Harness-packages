@@ -17,6 +17,8 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 
 | 目录 | 名称 |
 | --- | --- |
+| `theme-misty-jiangnan` | 烟雨江南 · 小楼听雨 / Misty Jiangnan |
+| `theme-rainy-retreat` | 雨屋书房 · 听雨 / Rainy Retreat |
 | `theme-phoebe` | Phoebe |
 | `theme-office` | Office |
 | `theme-maid-white` | Maid White |
@@ -36,9 +38,12 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-zhang-juzheng` | Zhang Juzheng |
 | `theme-christmas` | Christmas Night |
 | `theme-azeroth-expedition` | Azeroth Expedition · 艾泽拉斯 · 远征 |
+| `theme-wuxia-wandering-swordsman` | 江湖行·仗剑天涯 / Wuxia · Wandering Swordsman |
+| `theme-vice-city-sunset` | Vice City Sunset · 霓虹落日 |
 | `theme-paper-birds` | Paper Birds · 折纸飞鸟 |
 | `theme-spring-of-the-goat` | Spring of the Goat · 羊年新春 |
 | `theme-snowy-spring-festival` | Snowy Spring Festival · 瑞雪迎春 |
+| `theme-xp-classic` | Windows XP · 经典回忆 / XP Classic |
 
 ## 桌宠
 
