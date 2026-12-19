@@ -66,9 +66,7 @@ async function publishOne(directory) {
     })
   }
   await uploadMissing(release, names.zip, await readFile(path.join(temp, 'pack.zip')), 'application/zip')
-  if (built.pack.preview) {
-    await uploadMissing(release, names.preview, built.pack.preview.data, 'image/webp')
-  }
+  await uploadMissing(release, names.preview, built.pack.preview.data, 'image/webp')
   console.log(`${decision} ${names.tag}`)
   return entry
 }

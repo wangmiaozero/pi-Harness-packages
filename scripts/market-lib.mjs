@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { lstat, readdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import { assertScreenshot } from './preview.mjs'
 import { zipFiles } from './zip.mjs'
 
 export const LIMITS = {
@@ -49,6 +50,13 @@ export function mergeCatalog(existing, entries) {
   }
 }
 
+export function assertPreview(directoryName, pkg, data) {
+  if (!Array.isArray(pkg.files) || !pkg.files.includes('preview.webp')) {
+    throw new Error(`${directoryName} must list preview.webp in package.json files`)
+  }
+  assertScreenshot(data, `${directoryName}/preview.webp`)
+}
+
 export async function inspectPack(directory) {
   const directoryName = path.basename(directory)
   const pkg = JSON.parse(await readFile(path.join(directory, 'package.json'), 'utf8'))
@@ -91,7 +99,14 @@ export async function inspectPack(directory) {
   } else if (!files.some((file) => file.name === 'pet-pack.json')) {
     throw new Error(`${directoryName} is missing pet-pack.json`)
   }
-  const preview = files.find((file) => file.name === 'preview.webp') ?? null
+  const preview = files.find((file) => file.name === 'preview.webp')
+  assertPreview(directoryName, pkg, preview?.data)
+  if (!partOf) {
+    const file = files.find((entry) => entry.name === `${kind}-pack.json`)
+    if (JSON.parse(file.data.toString('utf8')).preview !== 'preview.webp') {
+      throw new Error(`${directoryName} must declare preview.webp in ${file.name}`)
+    }
+  }
   const author = typeof pkg.author === 'string' ? pkg.author : (pkg.author?.name ?? '')
   return {
     directoryName,
@@ -142,7 +157,7 @@ export function catalogEntry(built, repository) {
     sha256: built.sha256,
     compressedSize: built.compressedSize,
     unpackedSize: built.unpackedSize,
-    previewUrl: built.pack.preview ? `${base}/${names.preview}` : null
+    previewUrl: `${base}/${names.preview}`
   }
 }
 

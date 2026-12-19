@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
+import { assertPreview } from './market-lib.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const namePattern = /^@piharness\/(theme|pet)-[a-z0-9][a-z0-9-]*$/
@@ -10,12 +11,18 @@ const dirs = (await readdir(root, { withFileTypes: true }))
 
 if (dirs.length < 43) throw new Error(`expected the official packs, found ${dirs.length}`)
 const failures = []
+const previews = new Map()
 for (const dir of dirs) {
   const pkg = JSON.parse(await readFile(path.join(root, dir, 'package.json'), 'utf8'))
   if (!namePattern.test(pkg.name)) failures.push(`${dir} name`)
   if (pkg.scripts) failures.push(`${dir} scripts`)
   if (pkg.dependencies || pkg.devDependencies) failures.push(`${dir} dependencies`)
   if (pkg.publishConfig) failures.push(`${dir} publishConfig`)
+  const preview = await readFile(path.join(root, dir, 'preview.webp'))
+  assertPreview(dir, pkg, preview)
+  const digest = createHash('sha256').update(preview).digest('hex')
+  if (previews.has(digest)) failures.push(`${dir} repeats the preview of ${previews.get(digest)}`)
+  previews.set(digest, dir)
   const partOf = pkg.piHarness?.partOf
   if (partOf && !namePattern.test(partOf)) failures.push(`${dir} partOf`)
   if (Array.isArray(pkg.piHarness?.parts)) {
@@ -28,6 +35,7 @@ for (const dir of dirs) {
     const manifestName = dir.startsWith('theme-') ? 'theme-pack.json' : 'pet-pack.json'
     manifest = JSON.parse(await readFile(path.join(root, dir, manifestName), 'utf8'))
     if (!manifest.id || !manifest.version) failures.push(`${dir} manifest`)
+    if (manifest.preview !== 'preview.webp') failures.push(`${dir} manifest preview`)
   }
   const text = JSON.stringify(pkg) + JSON.stringify(manifest)
   if (text.includes('/Users/')) failures.push(`${dir} absolute path`)
@@ -35,14 +43,14 @@ for (const dir of dirs) {
 const bigfishPkg = JSON.parse(await readFile(path.join(root, 'pet-bigfish/package.json'), 'utf8'))
 const baseClips = ['idle','idle_stretch','idle_yawn','thinking','working','working_search','working_command','waiting','success','error','dragging','dragging_release','head_pat','poke','tail','eat_token']
 const bigfishDirs = ['pet-bigfish', ...Array.from({ length: 19 }, (_, index) => `pet-bigfish-${index + 2}`)]
-if (bigfishPkg.version !== '1.0.3' || bigfishPkg.piHarness?.parts || bigfishPkg.piHarness?.partOf) {
+if (bigfishPkg.version !== '1.0.4' || bigfishPkg.piHarness?.parts || bigfishPkg.piHarness?.partOf) {
   failures.push('bigfish parts')
 }
 const clipOwners = new Map()
 let labeled = 0
 for (const dir of bigfishDirs) {
   const pkg = JSON.parse(await readFile(path.join(root, dir, 'package.json'), 'utf8'))
-  if (pkg.version !== '1.0.3') failures.push(`${dir} version`)
+  if (pkg.version !== bigfishPkg.version) failures.push(`${dir} version`)
   const onDisk = await readdir(path.join(root, dir, 'clips'))
   if (dir === 'pet-bigfish') {
     const manifest = JSON.parse(await readFile(path.join(root, dir, 'pet-pack.json'), 'utf8'))

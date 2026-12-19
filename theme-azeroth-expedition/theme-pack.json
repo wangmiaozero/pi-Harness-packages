@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "azeroth-expedition",
+  "name": "艾泽拉斯 · 远征 / Azeroth Expedition",
+  "version": "1.0.0",
+  "author": "wangmiao",
+  "description": "艾泽拉斯 · 远征 · 在山城要塞中展开会话，黑铁与古铜环绕橡木侧栏，狮盾和蓝色传送门点亮工作区。 / Azeroth Expedition · A mountain keep with an oak sidebar, forged bronze and iron panels, a lion crest and a blue arcane gate.",
+  "license": "MIT",
+  "compatiblePiHarness": ">=2.4.41",
+  "preview": "preview.webp",
+  "variants": [
+    {
+      "id": "forgedDark",
+      "skinId": "forged-dark",
+      "name": "艾泽拉斯 · 远征 / Azeroth Expedition",
+      "appearance": "dark",
+      "portrait": false,
+      "accent": "#76caff",
+      "frameWidth": 1536,
+      "frameHeight": 1024,
+      "startup": false,
+      "cssImages": {
+        "--market-skin-keep": "assets/backgrounds/keep.webp",
+        "--market-skin-beam": "assets/textures/beam.webp",
+        "--market-skin-plaque": "assets/ornaments/plaque.webp",
+        "--market-skin-wood": "assets/textures/wood.webp",
+        "--market-skin-leather": "assets/textures/leather.webp",
+        "--market-skin-frame": "assets/borders/frame.webp",
+        "--market-skin-key": "assets/borders/key.webp",
+        "--market-skin-totem": "assets/ornaments/totem.webp",
+        "--market-skin-crest": "assets/ornaments/crest.webp",
+        "--market-skin-portal": "assets/ornaments/portal.webp",
+        "--market-skin-torch": "assets/ornaments/torch.webp",
+        "--market-skin-scroll": "assets/borders/scroll.webp"
+      }
+    }
+  ]
+}

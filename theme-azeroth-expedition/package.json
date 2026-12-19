@@ -1,0 +1,24 @@
+{
+  "name": "@piharness/theme-azeroth-expedition",
+  "version": "1.0.0",
+  "private": false,
+  "description": "艾泽拉斯 · 远征 · 在山城要塞中展开会话，黑铁与古铜环绕橡木侧栏，狮盾和蓝色传送门点亮工作区。 / Azeroth Expedition · A mountain keep with an oak sidebar, forged bronze and iron panels, a lion crest and a blue arcane gate.",
+  "license": "MIT",
+  "author": {
+    "name": "wangmiao",
+    "email": "tuziling84@gmail.com",
+    "url": "https://github.com/wangmiaozero"
+  },
+  "files": [
+    "theme-pack.json",
+    "preview.webp",
+    "assets",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "piHarness": {
+    "kind": "theme",
+    "compatible": ">=2.4.41"
+  }
+}

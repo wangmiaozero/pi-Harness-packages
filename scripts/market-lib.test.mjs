@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import test from 'node:test'
 import { inflateRawSync } from 'node:zlib'
-import { buildPackZip, decideRelease, listPacks, mergeCatalog } from './market-lib.mjs'
+import { assertPreview, buildPackZip, decideRelease, listPacks, mergeCatalog } from './market-lib.mjs'
 import { zipFiles } from './zip.mjs'
 
 test('scans every official pack directory', async () => {
@@ -23,6 +23,7 @@ test('packs pet-jelly into a zip and catalog entry', async () => {
   assert.equal(built.compressedSize, (await readFile(path.join(dir, 'pet.zip'))).length)
   const entry = (await import('./market-lib.mjs')).catalogEntry(built, 'wangmiaozero/pi-Harness-packages')
   assert.equal(entry.downloadUrl, `https://github.com/wangmiaozero/pi-Harness-packages/releases/download/pet-jelly-v${built.pack.version}/pet-jelly-v${built.pack.version}.zip`)
+  assert.equal(entry.previewUrl, entry.downloadUrl.replace(/\.zip$/, '-preview.webp'))
   assert.equal(entry.partOf, null)
   await rm(dir, { recursive: true, force: true })
 })
@@ -62,4 +63,14 @@ test('a changed action pack is the only selected directory', async () => {
   }
   assert.deepEqual([...selected], ['pet-bigfish-3'])
   await rm(dir, { recursive: true, force: true })
+})
+
+test('requires a declared landscape screenshot for each package', async () => {
+  const image = await readFile(path.resolve(import.meta.dirname, '../pet-jelly/preview.webp'))
+  const pkg = { files: ['preview.webp'] }
+  assert.throws(() => assertPreview('demo', {}, image), /list preview/)
+  assert.throws(() => assertPreview('demo', pkg, null), /landscape/)
+  assert.throws(() => assertPreview('demo', pkg, image.subarray(0, 20)), /landscape/)
+  const pixel = Buffer.from('UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAwA0JaQAA3AA/vuUAAA=', 'base64')
+  assert.throws(() => assertPreview('demo', pkg, pixel), /landscape/)
 })

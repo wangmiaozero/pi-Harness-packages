@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "grok",
   "name": "Grok",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "wangmiao",
   "description": "Grok character theme: a dark workspace with a Grok-styled character portrait, gold accents, and a startup animation with voice lines.",
   "license": "MIT",

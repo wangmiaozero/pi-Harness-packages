@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "starship",
   "name": "Starship Cockpit",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "wangmiao",
   "description": "Starship Cockpit theme: a dark workspace framed by a starship cockpit, with a deep-space backdrop, radar, a navigator character, and ice-blue accents.",
   "license": "MIT",

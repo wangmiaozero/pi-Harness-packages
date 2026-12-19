@@ -1,6 +1,6 @@
 {
   "name": "@piharness/pet-bigfish-15",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": false,
   "description": "大肥鱼动作包 15：给大肥鱼桌宠添加 10 个新动作——点击回应-害羞惊讶、点击回应-开心跃动、东张西望、动物环绕、堆雪人、放风筝、放河灯、放孔明灯、放烟花、蝴蝶蜜蜂环绕头顶开花。需要先安装大肥鱼（pet-bigfish）。 / BigFish action pack 15: adds 10 new actions to the BigFish pet, including click reactions, snowmen, kites, lanterns, and fireworks. Requires the BigFish pet (pet-bigfish).",
   "license": "MIT",
@@ -11,6 +11,7 @@
   },
   "files": [
     "clip-pack.json",
+    "preview.webp",
     "clips",
     "LICENSE",
     "README.md"

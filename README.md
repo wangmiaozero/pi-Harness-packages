@@ -11,6 +11,8 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 
 同一个版本内容不变会跳过。同一个版本内容变了会停止，需要先提高该目录 `package.json` 的 `version`。
 
+每个主题、桌宠和独立动作包都要截取完整的 Pi-Harness 工作区，保留侧栏、会话区和输入框。桌宠与动作包截图要展示对应的角色或动作。请勿使用单独的壁纸、立绘、动作帧或占位图。将横向截图保存为根目录下不超过 4 MiB 的 `preview.webp`，并将它列入 `package.json` 的 `files`。主题和桌宠清单的 `preview` 也指向这个文件。发布时预览图会作为独立的 GitHub Release 资源上传，市场可在安装前单独加载。
+
 ## 主题
 
 | 目录 | 名称 |
@@ -33,6 +35,7 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-deepseek` | DeepSeek |
 | `theme-zhang-juzheng` | Zhang Juzheng |
 | `theme-christmas` | Christmas Night |
+| `theme-azeroth-expedition` | Azeroth Expedition · 艾泽拉斯 · 远征 |
 | `theme-paper-birds` | Paper Birds · 折纸飞鸟 |
 | `theme-spring-of-the-goat` | Spring of the Goat · 羊年新春 |
 | `theme-snowy-spring-festival` | Snowy Spring Festival · 瑞雪迎春 |

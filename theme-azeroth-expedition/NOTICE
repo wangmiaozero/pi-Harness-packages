@@ -1,0 +1,24 @@
+Azeroth Expedition / 艾泽拉斯 · 远征
+Publisher: wangmiao
+License: MIT (see LICENSE)
+
+Original artwork created for this pack, 2026
+  backgrounds/keep — mountain valley, forest, tower, heraldic banner
+  textures/beam, wood, leather — rune masonry, riveted bronze straps, oak and hide
+  borders/frame, key, scroll — sapphire corner reliefs, gem key, parchment
+  ornaments/plaque, totem — engraved title mount, carved pillar and emerald
+  ornaments/crest — original lion shield, star, chain, sword, axe and pennants
+  ornaments/portal, torch — luminous rune circle and brazier lantern
+preview.webp is an actual Pi-Harness workspace capture using local sample data.
+
+Visual styling adapted from warcraftcn-ui, Copyright (c) 2025 warcraftcn.
+https://github.com/TheOrcDev/warcraftcn-ui/tree/67dfa8e30442ae042b3d63030c17cb00590542ff/components/ui/warcraftcn
+The host adapts the scalable frame rules in button.tsx, card.tsx, input.tsx,
+textarea.tsx and dropdown-menu.tsx and the focus treatment in styles/warcraft.css.
+The MIT license is included in assets/warcraftcn-MIT.txt.
+No upstream game artwork, cursors, emblems, audio or fonts are included.
+Headings use installed serif fonts. Body and code use the application's fonts.
+
+Unofficial, independently created theme. Warcraft and Azeroth are associated
+with Blizzard Entertainment. This project is not affiliated with or endorsed
+by Blizzard Entertainment. No rights to third-party marks are granted.
