@@ -15,6 +15,26 @@ test('scans every official pack directory', async () => {
   assert.equal(dirs.length >= 43, true)
 })
 
+test('both Spring Festival themes contain twelve distinct animals and thumbnails', async () => {
+  for (const [slug, original] of [['spring-of-the-goat', 'goat'], ['snowy-spring-festival', 'sheep']]) {
+    const dir = path.resolve(import.meta.dirname, '..', 'theme-' + slug)
+    const manifest = JSON.parse(await readFile(path.join(dir, 'theme-pack.json'), 'utf8'))
+    const { items, defaultId } = manifest.variants[0].scene
+    const ids = ['rat', 'ox', 'tiger', 'rabbit', 'dragon', 'snake', 'horse', original, 'monkey', 'rooster', 'dog', 'pig']
+    assert.equal(defaultId, original)
+    assert.deepEqual(items.map(item => item.id).sort(), ids.sort())
+    for (const field of ['image', 'thumbnail']) {
+      const images = new Set()
+      for (const item of items) {
+        const image = await readFile(path.join(dir, item[field]))
+        assert.equal(image.toString('ascii', 8, 12), 'WEBP')
+        images.add(image.toString('base64'))
+      }
+      assert.equal(images.size, 12)
+    }
+  }
+})
+
 test('packs pet-jelly into a zip and catalog entry', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'pack-'))
   const built = await buildPackZip(path.resolve(import.meta.dirname, '../pet-jelly'), path.join(dir, 'pet.zip'))

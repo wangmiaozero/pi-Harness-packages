@@ -2,9 +2,9 @@
   "formatVersion": 1,
   "id": "snowy-spring-festival",
   "name": "瑞雪迎春 / Snowy Spring Festival",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "author": "wangmiao",
-  "description": "瑞雪迎春 · 雪落宫檐，梅映灯火。换上喜欢的春联，让披着红斗篷的小羊陪你写代码。 / Snowy Spring Festival · Write your own spring couplets under snow-covered eaves, with glowing lanterns and a little lamb in a red cape.",
+  "description": "瑞雪迎春 · 雪落宫檐，梅映灯火。写一副春联，让当年的生肖伙伴披上红斗篷陪你迎春。 / Snowy Spring Festival · Write your own spring couplets under snowy eaves with this year’s zodiac animal in a red cape.",
   "license": "MIT",
   "compatiblePiHarness": ">=2.4.39",
   "preview": "preview.webp",
@@ -20,14 +20,14 @@
       "frameHeight": 832,
       "scene": {
         "label": {
-          "zh-CN": "生肖羊",
-          "en-US": "Sheep",
-          "zh-TW": "生肖羊",
-          "ja-JP": "ひつじ",
-          "ko-KR": "양",
-          "ru-RU": "Барашек",
-          "fr-FR": "Agneau",
-          "de-DE": "Lamm"
+          "zh-CN": "生肖",
+          "zh-TW": "生肖",
+          "en-US": "Zodiac animal",
+          "ja-JP": "干支",
+          "ko-KR": "띠 동물",
+          "ru-RU": "Символ года",
+          "fr-FR": "Animal de l’année",
+          "de-DE": "Tier des Jahres"
         },
         "defaultId": "sheep",
         "layers": {
@@ -36,6 +36,132 @@
           "base": "assets/scenery/snow-bank.webp"
         },
         "items": [
+          {
+            "id": "rat",
+            "name": {
+              "zh-CN": "生肖鼠",
+              "zh-TW": "生肖鼠",
+              "en-US": "Rat",
+              "ja-JP": "ねずみ",
+              "ko-KR": "쥐",
+              "ru-RU": "Крыса",
+              "fr-FR": "Rat",
+              "de-DE": "Ratte"
+            },
+            "image": "assets/decorations/zodiac-rat.webp",
+            "thumbnail": "assets/decorations/rat-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "ox",
+            "name": {
+              "zh-CN": "生肖牛",
+              "zh-TW": "生肖牛",
+              "en-US": "Ox",
+              "ja-JP": "牛",
+              "ko-KR": "소",
+              "ru-RU": "Бык",
+              "fr-FR": "Buffle",
+              "de-DE": "Büffel"
+            },
+            "image": "assets/decorations/zodiac-ox.webp",
+            "thumbnail": "assets/decorations/ox-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "tiger",
+            "name": {
+              "zh-CN": "生肖虎",
+              "zh-TW": "生肖虎",
+              "en-US": "Tiger",
+              "ja-JP": "虎",
+              "ko-KR": "호랑이",
+              "ru-RU": "Тигр",
+              "fr-FR": "Tigre",
+              "de-DE": "Tiger"
+            },
+            "image": "assets/decorations/zodiac-tiger.webp",
+            "thumbnail": "assets/decorations/tiger-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "rabbit",
+            "name": {
+              "zh-CN": "生肖兔",
+              "zh-TW": "生肖兔",
+              "en-US": "Rabbit",
+              "ja-JP": "うさぎ",
+              "ko-KR": "토끼",
+              "ru-RU": "Кролик",
+              "fr-FR": "Lapin",
+              "de-DE": "Hase"
+            },
+            "image": "assets/decorations/zodiac-rabbit.webp",
+            "thumbnail": "assets/decorations/rabbit-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "dragon",
+            "name": {
+              "zh-CN": "生肖龙",
+              "zh-TW": "生肖龍",
+              "en-US": "Dragon",
+              "ja-JP": "龍",
+              "ko-KR": "용",
+              "ru-RU": "Дракон",
+              "fr-FR": "Dragon",
+              "de-DE": "Drache"
+            },
+            "image": "assets/decorations/zodiac-dragon.webp",
+            "thumbnail": "assets/decorations/dragon-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "snake",
+            "name": {
+              "zh-CN": "生肖蛇",
+              "zh-TW": "生肖蛇",
+              "en-US": "Snake",
+              "ja-JP": "蛇",
+              "ko-KR": "뱀",
+              "ru-RU": "Змея",
+              "fr-FR": "Serpent",
+              "de-DE": "Schlange"
+            },
+            "image": "assets/decorations/zodiac-snake.webp",
+            "thumbnail": "assets/decorations/snake-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "horse",
+            "name": {
+              "zh-CN": "生肖马",
+              "zh-TW": "生肖馬",
+              "en-US": "Horse",
+              "ja-JP": "馬",
+              "ko-KR": "말",
+              "ru-RU": "Лошадь",
+              "fr-FR": "Cheval",
+              "de-DE": "Pferd"
+            },
+            "image": "assets/decorations/zodiac-horse.webp",
+            "thumbnail": "assets/decorations/horse-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
           {
             "id": "sheep",
             "name": {
@@ -50,6 +176,78 @@
             },
             "image": "assets/decorations/zodiac-sheep.webp",
             "thumbnail": "assets/decorations/sheep-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "monkey",
+            "name": {
+              "zh-CN": "生肖猴",
+              "zh-TW": "生肖猴",
+              "en-US": "Monkey",
+              "ja-JP": "猿",
+              "ko-KR": "원숭이",
+              "ru-RU": "Обезьяна",
+              "fr-FR": "Singe",
+              "de-DE": "Affe"
+            },
+            "image": "assets/decorations/zodiac-monkey.webp",
+            "thumbnail": "assets/decorations/monkey-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "rooster",
+            "name": {
+              "zh-CN": "生肖鸡",
+              "zh-TW": "生肖雞",
+              "en-US": "Rooster",
+              "ja-JP": "鶏",
+              "ko-KR": "닭",
+              "ru-RU": "Петух",
+              "fr-FR": "Coq",
+              "de-DE": "Hahn"
+            },
+            "image": "assets/decorations/zodiac-rooster.webp",
+            "thumbnail": "assets/decorations/rooster-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "dog",
+            "name": {
+              "zh-CN": "生肖狗",
+              "zh-TW": "生肖狗",
+              "en-US": "Dog",
+              "ja-JP": "犬",
+              "ko-KR": "개",
+              "ru-RU": "Собака",
+              "fr-FR": "Chien",
+              "de-DE": "Hund"
+            },
+            "image": "assets/decorations/zodiac-dog.webp",
+            "thumbnail": "assets/decorations/dog-thumb.webp",
+            "scale": 1,
+            "anchorX": 0.5,
+            "anchorY": 0.96
+          },
+          {
+            "id": "pig",
+            "name": {
+              "zh-CN": "生肖猪",
+              "zh-TW": "生肖豬",
+              "en-US": "Pig",
+              "ja-JP": "豚",
+              "ko-KR": "돼지",
+              "ru-RU": "Свинья",
+              "fr-FR": "Cochon",
+              "de-DE": "Schwein"
+            },
+            "image": "assets/decorations/zodiac-pig.webp",
+            "thumbnail": "assets/decorations/pig-thumb.webp",
             "scale": 1,
             "anchorX": 0.5,
             "anchorY": 0.96

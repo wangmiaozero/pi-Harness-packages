@@ -41,7 +41,7 @@ Pi-Harness 官方主题和桌宠。每个目录是一套独立资源，在 Pi-Ha
 | `theme-wuxia-wandering-swordsman` | 江湖行·仗剑天涯 / Wuxia · Wandering Swordsman |
 | `theme-vice-city-sunset` | Vice City Sunset · 霓虹落日 |
 | `theme-paper-birds` | Paper Birds · 折纸飞鸟 |
-| `theme-spring-of-the-goat` | Spring of the Goat · 羊年新春 |
+| `theme-spring-of-the-goat` | Zodiac Spring · 生肖迎春 |
 | `theme-snowy-spring-festival` | Snowy Spring Festival · 瑞雪迎春 |
 | `theme-xp-classic` | Windows XP · 经典回忆 / XP Classic |
 

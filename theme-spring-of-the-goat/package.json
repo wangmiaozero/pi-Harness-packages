@@ -1,8 +1,8 @@
 {
   "name": "@piharness/theme-spring-of-the-goat",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": false,
-  "description": "羊年新春 · 红梅挑起两盏宫灯，披红围巾的折纸羊立在云山之间。 / Spring of the Goat · A paper goat in a red scarf stands above the clouds, beneath plum blossoms and a pair of lanterns.",
+  "description": "生肖迎春 · 红梅映宫灯，十二只围着红围巾的折纸生肖每年轮流登场。 / Zodiac Spring · A new paper zodiac animal in a red scarf greets you each year beneath plum blossoms and lanterns.",
   "license": "MIT",
   "author": {
     "name": "wangmiao",
