@@ -35,6 +35,17 @@ for (const dir of dirs) {
     const manifestName = dir.startsWith('theme-') ? 'theme-pack.json' : 'pet-pack.json'
     manifest = JSON.parse(await readFile(path.join(root, dir, manifestName), 'utf8'))
     if (!manifest.id || !manifest.version) failures.push(`${dir} manifest`)
+    if (dir.startsWith('theme-')) {
+      if (!Array.isArray(manifest.variants) || !manifest.variants.length) failures.push(`${dir} missing variants`)
+      for (const variant of manifest.variants ?? []) {
+        if (!['dark', 'light'].includes(variant.appearance) || !/^#[0-9a-f]{6}$/i.test(variant.accent)) {
+          failures.push(`${dir} ${variant.id} needs an appearance and opaque accent`)
+        }
+        if (Object.keys(variant.cssImages ?? {}).some(key => key.startsWith('--ask-'))) {
+          failures.push(`${dir} ${variant.id} cannot replace Ask User colors with images`)
+        }
+      }
+    }
     if (manifest.preview !== 'preview.webp') failures.push(`${dir} manifest preview`)
   }
   const text = JSON.stringify(pkg) + JSON.stringify(manifest)
